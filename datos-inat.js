@@ -1,7 +1,7 @@
 /* Generado por herramientas/actualizar_inat.py — no editar a mano.
  * Observaciones de iNaturalist en un radio de 0.75 km alrededor de San Blas Reserva Ambiental. */
 window.INAT = {
- "actualizado": "2026-11-23",
+ "actualizado": "2026-11-29",
  "zona": {
   "lat": 28.0385,
   "lng": -16.6035,
@@ -18,7 +18,7 @@ window.INAT = {
    "grupo": "plantas",
    "observaciones": 8,
    "investigacion": 8,
-   "observadores": 5,
+   "observadores": 3,
    "ultima": "2026-03-01",
    "proyecto": 7,
    "estatus": [],
@@ -34,8 +34,8 @@ window.INAT = {
    },
    "grupo": "reptiles",
    "observaciones": 7,
-   "investigacion": 7,
-   "observadores": 5,
+   "investigacion": 3,
+   "observadores": 4,
    "ultima": "2026-09-08",
    "proyecto": 4,
    "estatus": [
@@ -60,7 +60,7 @@ window.INAT = {
    "grupo": "plantas",
    "observaciones": 5,
    "investigacion": 5,
-   "observadores": 5,
+   "observadores": 3,
    "ultima": "2026-02-11",
    "proyecto": 5,
    "estatus": [],
@@ -102,7 +102,7 @@ window.INAT = {
    "grupo": "plantas",
    "observaciones": 5,
    "investigacion": 5,
-   "observadores": 5,
+   "observadores": 4,
    "ultima": "2026-03-01",
    "proyecto": 4,
    "estatus": [],
@@ -117,7 +117,7 @@ window.INAT = {
    },
    "grupo": "plantas",
    "observaciones": 4,
-   "investigacion": 4,
+   "investigacion": 3,
    "observadores": 4,
    "ultima": "2026-03-01",
    "proyecto": 3,
@@ -185,6 +185,30 @@ window.INAT = {
    "foto": null
   },
   {
+   "taxon_id": 701053,
+   "cientifico": "Cneorum pulverulentum",
+   "nombre": {
+    "es": "Leña buena",
+    "de": "Staubiger Zeiland"
+   },
+   "grupo": "plantas",
+   "observaciones": 3,
+   "investigacion": 1,
+   "observadores": 1,
+   "ultima": "2026-11-25",
+   "proyecto": 3,
+   "estatus": [
+    "endemica-canaria"
+   ],
+   "foto": {
+    "src": "img/inat/701053.jpeg",
+    "tipo": "foto",
+    "credito": "(c) Daniel Cahen, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "url": "https://www.inaturalist.org/photos/14392550"
+   }
+  },
+  {
    "taxon_id": 71191,
    "cientifico": "Mesembryanthemum nodiflorum",
    "nombre": {
@@ -195,7 +219,7 @@ window.INAT = {
    "grupo": "plantas",
    "observaciones": 3,
    "investigacion": 3,
-   "observadores": 3,
+   "observadores": 2,
    "ultima": "2025-07-12",
    "proyecto": 1,
    "estatus": [
@@ -220,7 +244,7 @@ window.INAT = {
    "grupo": "plantas",
    "observaciones": 3,
    "investigacion": 3,
-   "observadores": 3,
+   "observadores": 2,
    "ultima": "2026-07-09",
    "proyecto": 3,
    "estatus": [],
@@ -288,7 +312,7 @@ window.INAT = {
    "grupo": "insectos",
    "observaciones": 2,
    "investigacion": 2,
-   "observadores": 2,
+   "observadores": 1,
    "ultima": "2026-03-01",
    "proyecto": 2,
    "estatus": [
@@ -411,7 +435,7 @@ window.INAT = {
    "grupo": "insectos",
    "observaciones": 2,
    "investigacion": 2,
-   "observadores": 2,
+   "observadores": 1,
    "ultima": "2026-03-01",
    "proyecto": 2,
    "estatus": [
@@ -460,7 +484,7 @@ window.INAT = {
    "grupo": "insectos",
    "observaciones": 2,
    "investigacion": 2,
-   "observadores": 2,
+   "observadores": 1,
    "ultima": "2026-03-01",
    "proyecto": 2,
    "estatus": [
@@ -485,37 +509,13 @@ window.INAT = {
    "grupo": "aves",
    "observaciones": 2,
    "investigacion": 2,
-   "observadores": 2,
+   "observadores": 1,
    "ultima": "2026-05-06",
    "proyecto": 0,
    "estatus": [
     "introducida"
    ],
    "foto": null
-  },
-  {
-   "taxon_id": 58392,
-   "cientifico": "Typha domingensis",
-   "nombre": {
-    "es": "Enea",
-    "en": "Southern cattail"
-   },
-   "grupo": "plantas",
-   "observaciones": 2,
-   "investigacion": 1,
-   "observadores": 2,
-   "ultima": "2026-03-01",
-   "proyecto": 2,
-   "estatus": [
-    "nativa"
-   ],
-   "foto": {
-    "src": "img/inat/58392.jpeg",
-    "tipo": "foto",
-    "credito": "(c) Todd Fitzgerald, some rights reserved (CC BY-NC)",
-    "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/397135600"
-   }
   },
   {
    "taxon_id": 793735,
@@ -776,30 +776,6 @@ window.INAT = {
     "credito": "(c) MARC MARTIN SOLA, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
     "url": "https://www.inaturalist.org/photos/197457958"
-   }
-  },
-  {
-   "taxon_id": 701053,
-   "cientifico": "Cneorum pulverulentum",
-   "nombre": {
-    "es": "Leña buena",
-    "de": "Staubiger Zeiland"
-   },
-   "grupo": "plantas",
-   "observaciones": 1,
-   "investigacion": 1,
-   "observadores": 1,
-   "ultima": "2024-05-14",
-   "proyecto": 1,
-   "estatus": [
-    "endemica-canaria"
-   ],
-   "foto": {
-    "src": "img/inat/701053.jpeg",
-    "tipo": "foto",
-    "credito": "(c) Daniel Cahen, some rights reserved (CC BY)",
-    "licencia": "cc-by",
-    "url": "https://www.inaturalist.org/photos/14392550"
    }
   },
   {
@@ -1132,7 +1108,7 @@ window.INAT = {
    "investigacion": 1,
    "observadores": 1,
    "ultima": "2026-03-01",
-   "proyecto": 2,
+   "proyecto": 3,
    "estatus": [
     "endemica-tenerife"
    ],
@@ -1544,6 +1520,30 @@ window.INAT = {
    "foto": null
   },
   {
+   "taxon_id": 58392,
+   "cientifico": "Typha domingensis",
+   "nombre": {
+    "es": "Enea",
+    "en": "Southern cattail"
+   },
+   "grupo": "plantas",
+   "observaciones": 1,
+   "investigacion": 1,
+   "observadores": 1,
+   "ultima": "2026-02-11",
+   "proyecto": 2,
+   "estatus": [
+    "nativa"
+   ],
+   "foto": {
+    "src": "img/inat/58392.jpeg",
+    "tipo": "foto",
+    "credito": "(c) Todd Fitzgerald, some rights reserved (CC BY-NC)",
+    "licencia": "cc-by-nc",
+    "url": "https://www.inaturalist.org/photos/397135600"
+   }
+  },
+  {
    "taxon_id": 1364040,
    "cientifico": "Camponotus feae",
    "nombre": {
@@ -1565,30 +1565,6 @@ window.INAT = {
     "credito": "(c) Mónica Pérez-Gil, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
     "url": "https://www.inaturalist.org/photos/286315998"
-   }
-  },
-  {
-   "taxon_id": 557175,
-   "cientifico": "Hogna ferox",
-   "nombre": {
-    "es": "Tarántula"
-   },
-   "grupo": "aracnidos",
-   "observaciones": 0,
-   "investigacion": 0,
-   "observadores": 0,
-   "ultima": "",
-   "proyecto": 0,
-   "estatus": [
-    "nativa",
-    "vista-reserva"
-   ],
-   "foto": {
-    "src": "img/inat/557175.jpg",
-    "tipo": "foto",
-    "credito": "(c) Óscar Mendez, some rights reserved (CC BY-NC)",
-    "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/166004187"
    }
   },
   {
