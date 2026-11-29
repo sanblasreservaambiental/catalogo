@@ -42,6 +42,14 @@ Las especies que ya tienen ficha en `datos.js` reciben el número de observacion
 las nuevas aparecen como «ficha en preparación» hasta que se redacte su texto en `datos.js`. Las observaciones
 con ubicación oculta (especies protegidas o autores que la esconden) llevan la etiqueta «Ubicación aproximada».
 
+## Fotos de las aves
+
+Las 19 aves de la guía llevan fotos de iNaturalist con licencia libre (CC0, CC BY, CC BY-SA, CC BY-NC
+o CC BY-NC-SA), elegidas a mano y, siempre que se pudo, tomadas en el sur de Tenerife. La lista
+(ficha, número de foto, licencia y autoría) está en `herramientas/fotos-aves.tsv`. Para cambiar una,
+editar esa línea, bajar `https://inaturalist-open-data.s3.amazonaws.com/photos/<número>/medium.<ext>`
+a `img/<ficha>.jpg` y poner los mismos datos en la `foto` de esa ave en `datos.js`.
+
 ## Usar sin conexión (móvil)
 
 El botón «Descargar para usar sin conexión» guarda en el móvil la web entera,

@@ -101,7 +101,6 @@ window.GRUPOS = {
 };
 
 const CRED_PLANTAS = "Guía de plantas de San Blas Reserva Ambiental";
-const CRED_AVES = "Guía de aves de San Blas Reserva Ambiental";
 
 window.ESPECIES = [
 /* ───────────────────────── PLANTAS ───────────────────────── */
@@ -303,7 +302,7 @@ window.ESPECIES = [
   id: "zarapito-trinador", grupo: "aves", cientifico: "Numenius phaeopus",
   nombre: { es: "Zarapito trinador", en: "Whimbrel", de: "Regenbrachvogel" },
   estatus: ["invernante"],
-  foto: { src: "img/zarapito-trinador.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/zarapito-trinador.jpg", tipo: "foto", credito: "(c) Christoph Moning, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/184032798" },
   descripcion: {
     es: "Ave limícola de patas largas y un pico largo y curvado hacia abajo, con rayas oscuras en la cabeza. Llega del norte de Europa en otoño y pasa el invierno en las costas rocosas, donde busca cangrejos y gusanos. Se reconoce por su canto: un trino rápido de unas siete notas.",
     en: "A long-legged wader with a long, down-curved bill and dark stripes on its head. It arrives from northern Europe in autumn and spends the winter on rocky shores, hunting crabs and worms. It is recognised by its call: a rapid trill of about seven notes.",
@@ -319,7 +318,7 @@ window.ESPECIES = [
   id: "tarro-canelo", grupo: "aves", cientifico: "Tadorna ferruginea",
   nombre: { es: "Tarro canelo", en: "Ruddy shelduck", de: "Rostgans" },
   estatus: ["nativa"],
-  foto: { src: "img/tarro-canelo.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/tarro-canelo.jpg", tipo: "foto", credito: "(c) Przemek Chmielewski, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/655252785" },
   descripcion: {
     es: "Pato grande de color canela anaranjado, con la cabeza más clara y las alas blancas y negras que se ven al volar. Llegó por sí solo a Fuerteventura a finales del siglo XX y desde allí se ha ido viendo en otras islas, en charcas y embalses.",
     en: "A large orange-cinnamon duck with a paler head and black-and-white wings visible in flight. It colonised Fuerteventura on its own at the end of the 20th century and has since been seen on other islands, at ponds and reservoirs.",
@@ -335,7 +334,7 @@ window.ESPECIES = [
   id: "garceta-comun", grupo: "aves", cientifico: "Egretta garzetta",
   nombre: { es: "Garceta común", en: "Little egret", de: "Seidenreiher" },
   estatus: ["nativa", "invernante"],
-  foto: { src: "img/garceta-comun.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/garceta-comun.jpg", tipo: "foto", credito: "(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/183022940" },
   descripcion: {
     es: "Garza pequeña y totalmente blanca, con pico negro y patas negras terminadas en dedos amarillos, como si llevara zapatillas. Pesca en charcos de la costa, charcas y estanques, caminando despacio y lanzando el pico con rapidez.",
     en: "A small, all-white heron with a black bill and black legs ending in yellow feet, as if it were wearing slippers. It fishes in rock pools, ponds and reservoirs, walking slowly and striking quickly with its bill.",
@@ -351,7 +350,7 @@ window.ESPECIES = [
   id: "alpispa", grupo: "aves", cientifico: "Motacilla cinerea canariensis",
   nombre: { es: "Alpispa", en: "Grey wagtail", de: "Gebirgsstelze" },
   estatus: ["subespecie-endemica", "residente"],
-  foto: { src: "img/alpispa.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/alpispa.jpg", tipo: "foto", credito: "(c) marcelfinlay, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/595328263" },
   descripcion: {
     es: "Pajarito de espalda gris y vientre amarillo intenso, con una cola larga que mueve sin parar arriba y abajo. En Canarias vive una subespecie propia. Le gustan los sitios con agua: barrancos, acequias, tanques y jardines.",
     en: "A small bird with a grey back and bright yellow belly and a long tail that it constantly wags up and down. A subspecies unique to the Canary Islands lives here. It likes places with water: ravines, irrigation channels, water tanks and gardens.",
@@ -367,7 +366,7 @@ window.ESPECIES = [
   id: "anade-azulon", grupo: "aves", cientifico: "Anas platyrhynchos",
   nombre: { es: "Ánade azulón", en: "Mallard", de: "Stockente" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/anade-azulon.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/anade-azulon.jpg", tipo: "foto", credito: "(c) araneusdiadematus, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/610358484" },
   descripcion: {
     es: "El pato más conocido. El macho tiene la cabeza verde brillante y un collar blanco; la hembra es parda moteada. Ambos llevan una mancha azul en el ala. Se ve en charcas, estanques y embalses.",
     en: "The best-known duck. The male has a glossy green head and a white collar; the female is mottled brown. Both have a blue patch on the wing. It is seen at ponds, pools and reservoirs.",
@@ -383,7 +382,7 @@ window.ESPECIES = [
   id: "alcaudon-real", grupo: "aves", cientifico: "Lanius meridionalis koenigi",
   nombre: { es: "Alcaudón real", en: "Southern grey shrike", de: "Südlicher Raubwürger" },
   estatus: ["subespecie-endemica", "residente"],
-  foto: { src: "img/alcaudon-real.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/alcaudon-real.jpg", tipo: "foto", credito: "(c) František Lamla, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/483148036" },
   descripcion: {
     es: "Pájaro gris y blanco con un antifaz negro y pico ganchudo, como un pequeño halcón. Se posa en lo alto de los arbustos para vigilar y caza insectos, lagartijas y hasta pequeños pájaros. En Canarias orientales y Tenerife vive una subespecie propia.",
     en: "A grey-and-white bird with a black mask and hooked bill, like a small falcon. It perches on top of shrubs to keep watch and hunts insects, lizards and even small birds. An endemic subspecies lives in the eastern Canaries and Tenerife.",
@@ -399,7 +398,7 @@ window.ESPECIES = [
   id: "garza-real", grupo: "aves", cientifico: "Ardea cinerea",
   nombre: { es: "Garza real", en: "Grey heron", de: "Graureiher" },
   estatus: ["invernante"],
-  foto: { src: "img/garza-real.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/garza-real.jpg", tipo: "foto", credito: "no rights reserved (CC0)", licencia: "cc0", url: "https://www.inaturalist.org/photos/521232038" },
   descripcion: {
     es: "Garza grande y gris, de cuello largo y pico amarillo en forma de puñal, con una ceja negra que termina en un penacho. Se queda inmóvil mucho rato en la orilla del mar o de las charcas esperando a que pase un pez. Vuela con el cuello recogido en forma de S.",
     en: "A large grey heron with a long neck, a dagger-like yellow bill and a black eyebrow ending in a plume. It stands motionless for a long time on the seashore or by ponds, waiting for a fish to pass. It flies with its neck folded in an S shape.",
@@ -415,7 +414,7 @@ window.ESPECIES = [
   id: "bisbita-caminero", grupo: "aves", cientifico: "Anthus berthelotii",
   nombre: { es: "Bisbita caminero", en: "Berthelot's pipit", de: "Kanarenpieper" },
   estatus: ["endemica-macaro", "residente"],
-  foto: { src: "img/bisbita-caminero.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/bisbita-caminero.jpg", tipo: "foto", credito: "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/315619269" },
   descripcion: {
     es: "Pajarito pardo con el pecho rayado y una ceja clara. Pasa casi todo el tiempo en el suelo, corriendo entre piedras y por los senderos, y por eso se llama «caminero»: es muy probable que lo vean durante la visita. Solo vive en Canarias, Madeira y las Salvajes.",
     en: "A small brown bird with a streaked breast and a pale eyebrow. It spends most of its time on the ground, running among stones and along paths, which is why it is called the “path pipit” in Spanish: you are very likely to see it on your visit. It lives only in the Canaries, Madeira and the Savage Islands.",
@@ -431,7 +430,7 @@ window.ESPECIES = [
   id: "cernicalo", grupo: "aves", cientifico: "Falco tinnunculus canariensis",
   nombre: { es: "Cernícalo", en: "Common kestrel", de: "Turmfalke" },
   estatus: ["subespecie-endemica", "residente"],
-  foto: { src: "img/cernicalo.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/cernicalo.jpg", tipo: "foto", credito: "(c) pepeyoda, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/472023017" },
   descripcion: {
     es: "Halcón pequeño de espalda rojiza con manchas negras y cola larga. Se queda suspendido en el aire batiendo las alas, «cerniéndose», mientras busca lagartos, ratones e insectos. Es la rapaz más fácil de ver en la reserva y en Canarias vive una subespecie propia.",
     en: "A small falcon with a reddish, black-spotted back and long tail. It hovers in the air, beating its wings, while it looks for lizards, mice and insects. It is the easiest bird of prey to see in the reserve, and a subspecies of its own lives in the Canaries.",
@@ -447,7 +446,7 @@ window.ESPECIES = [
   id: "gaviota-sombria", grupo: "aves", cientifico: "Larus fuscus",
   nombre: { es: "Gaviota sombría", en: "Lesser black-backed gull", de: "Heringsmöwe" },
   estatus: ["invernante"],
-  foto: { src: "img/gaviota-sombria.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/gaviota-sombria.jpg", tipo: "foto", credito: "(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/241070203" },
   descripcion: {
     es: "Gaviota grande con la espalda y las alas de color gris oscuro, casi negro, la cabeza blanca y las patas amarillas. Llega del norte de Europa a pasar el invierno en la costa canaria.",
     en: "A large gull with dark grey, almost black back and wings, a white head and yellow legs. It comes from northern Europe to spend the winter on the Canarian coast.",
@@ -463,7 +462,7 @@ window.ESPECIES = [
   id: "gallineta-comun", grupo: "aves", cientifico: "Gallinula chloropus",
   nombre: { es: "Gallineta común", en: "Common moorhen", de: "Teichhuhn" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/gallineta-comun.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/gallineta-comun.jpg", tipo: "foto", credito: "(c) Mapi, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/244345399" },
   descripcion: {
     es: "Ave acuática oscura con el pico rojo y la punta amarilla, una línea blanca en el costado y patas verdes con dedos muy largos. Nada moviendo la cabeza adelante y atrás y se esconde enseguida entre las plantas de charcas y estanques.",
     en: "A dark waterbird with a red, yellow-tipped bill, a white line along its flank and green legs with very long toes. It swims bobbing its head back and forth and quickly hides among the plants of ponds and pools.",
@@ -479,7 +478,7 @@ window.ESPECIES = [
   id: "vencejo-unicolor", grupo: "aves", cientifico: "Apus unicolor",
   nombre: { es: "Vencejo unicolor", en: "Plain swift", de: "Einfarbsegler" },
   estatus: ["endemica-macaro", "estival"],
-  foto: { src: "img/vencejo-unicolor.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/vencejo-unicolor.jpg", tipo: "foto", credito: "(c) David Barros Cardona, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/179028872" },
   descripcion: {
     es: "Ave pardo oscura con alas largas en forma de hoz, siempre en el aire: come, bebe y hasta duerme volando, y casi nunca se posa en el suelo. Solo cría en Canarias y Madeira. En invierno muchos se van a África.",
     en: "A dark brown bird with long, sickle-shaped wings, always in the air: it eats, drinks and even sleeps while flying, and almost never lands on the ground. It breeds only in the Canaries and Madeira. Many migrate to Africa in winter.",
@@ -495,7 +494,7 @@ window.ESPECIES = [
   id: "tabobo", grupo: "aves", cientifico: "Upupa epops",
   nombre: { es: "Tabobo", en: "Hoopoe", de: "Wiedehopf" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/tabobo.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/tabobo.jpg", tipo: "foto", credito: "(c) hedgyca, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/480219291" },
   descripcion: {
     es: "Inconfundible: plumaje anaranjado, alas a rayas blancas y negras, pico largo y curvo y una cresta en abanico que abre cuando se asusta. Busca larvas e insectos picando en el suelo. Su canto es un «bu-bu-bu» suave.",
     en: "Unmistakable: orange plumage, black-and-white striped wings, a long curved bill and a fan-shaped crest that it raises when alarmed. It probes the ground for larvae and insects. Its call is a soft “oop-oop-oop”.",
@@ -511,7 +510,7 @@ window.ESPECIES = [
   id: "cuervo-canario", grupo: "aves", cientifico: "Corvus corax canariensis",
   nombre: { es: "Cuervo canario", en: "Canary Islands raven", de: "Kanaren-Kolkrabe" },
   estatus: ["subespecie-endemica", "residente", "protegida"],
-  foto: { src: "img/cuervo-canario.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/cuervo-canario.jpg", tipo: "foto", credito: "(c) pepeyoda, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/471223695" },
   descripcion: {
     es: "El pájaro más grande de color negro de las islas, con pico grueso y cola en forma de cuña. Es muy inteligente y suele ir en pareja. En Tenerife se ha vuelto escaso y está protegido, así que verlo es una suerte.",
     en: "The largest all-black bird on the islands, with a heavy bill and wedge-shaped tail. It is very intelligent and usually seen in pairs. It has become scarce on Tenerife and is protected, so seeing one is a stroke of luck.",
@@ -527,7 +526,7 @@ window.ESPECIES = [
   id: "buho-chico", grupo: "aves", cientifico: "Asio otus canariensis",
   nombre: { es: "Búho chico o coruja", en: "Long-eared owl", de: "Waldohreule" },
   estatus: ["subespecie-endemica", "residente"],
-  foto: { src: "img/buho-chico.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/buho-chico.jpg", tipo: "foto", credito: "(c) Daniel Suárez, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/227850238" },
   descripcion: {
     es: "Búho mediano, de plumaje pardo con rayas, ojos naranjas y dos penachos de plumas en la cabeza que parecen orejas. Es nocturno: de día se queda quieto y camuflado en árboles o riscos. Caza sobre todo ratones.",
     en: "A medium-sized owl with streaked brown plumage, orange eyes and two feather tufts on its head that look like ears. It is nocturnal: by day it stays still and camouflaged in trees or on cliffs. It hunts mainly mice.",
@@ -543,7 +542,7 @@ window.ESPECIES = [
   id: "paloma-bravia", grupo: "aves", cientifico: "Columba livia",
   nombre: { es: "Paloma bravía", en: "Rock dove", de: "Felsentaube" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/paloma-bravia.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/paloma-bravia.jpg", tipo: "foto", credito: "(c) Christoph Moning, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/183573133" },
   descripcion: {
     es: "Paloma gris azulada con reflejos verdes y morados en el cuello y dos barras negras en las alas. La paloma salvaje anida en riscos y cuevas de los barrancos y de la costa.",
     en: "A bluish-grey pigeon with green and purple sheen on the neck and two black wing bars. The wild form nests on cliffs and in caves in ravines and along the coast.",
@@ -559,7 +558,7 @@ window.ESPECIES = [
   id: "tortola-turca", grupo: "aves", cientifico: "Streptopelia decaocto",
   nombre: { es: "Tórtola turca", en: "Eurasian collared dove", de: "Türkentaube" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/tortola-turca.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/tortola-turca.jpg", tipo: "foto", credito: "(c) Arctic, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/55836184" },
   descripcion: {
     es: "Tórtola de color crema grisáceo con un collar negro fino en la nuca. Su arrullo de tres notas se oye mucho en pueblos y jardines. Se ha extendido por toda Europa en el siglo XX y llegó a Canarias en los años noventa.",
     en: "A greyish-cream dove with a thin black collar on the nape. Its three-note cooing is often heard in villages and gardens. It spread across Europe during the 20th century and reached the Canaries in the 1990s.",
@@ -575,7 +574,7 @@ window.ESPECIES = [
   id: "perdiz-moruna", grupo: "aves", cientifico: "Alectoris barbara koenigi",
   nombre: { es: "Perdiz moruna", en: "Barbary partridge", de: "Felsenhuhn" },
   estatus: ["introducida", "residente"],
-  foto: { src: "img/perdiz-moruna.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/perdiz-moruna.jpg", tipo: "foto", credito: "(c) Yves Bas, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/109526822" },
   descripcion: {
     es: "Perdiz de pico y patas rojas, flancos con rayas y un collar castaño salpicado de puntos blancos. Vive en laderas pedregosas con matorral y corre más que vuela. Fue traída a Canarias desde el norte de África hace siglos.",
     en: "A partridge with a red bill and legs, barred flanks and a chestnut collar dotted with white. It lives on stony, scrubby slopes and runs more than it flies. It was brought to the Canaries from North Africa centuries ago.",
@@ -591,7 +590,7 @@ window.ESPECIES = [
   id: "pardela-pichoneta", grupo: "aves", cientifico: "Puffinus puffinus",
   nombre: { es: "Pardela pichoneta", en: "Manx shearwater", de: "Schwarzschnabel-Sturmtaucher" },
   estatus: ["nativa", "estival", "protegida"],
-  foto: { src: "img/pardela-pichoneta.jpg", tipo: "lamina", credito: CRED_AVES },
+  foto: { src: "img/pardela-pichoneta.jpg", tipo: "foto", credito: "(c) Andrew Thompson, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/111005655" },
   descripcion: {
     es: "Ave marina negra por encima y blanca por debajo, que vuela rasante sobre las olas. Pasa la vida en alta mar y solo viene a tierra de noche para criar en cuevas y grietas de los acantilados. En otoño los pollos que salen del nido pueden deslumbrarse con las luces y caer en pueblos y carreteras.",
     en: "A seabird, black above and white below, that skims low over the waves. It lives on the open ocean and only comes ashore at night to breed in burrows and cracks in cliffs. In autumn, fledglings can be dazzled by artificial lights and fall onto towns and roads.",

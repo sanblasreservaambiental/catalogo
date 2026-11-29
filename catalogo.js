@@ -32,7 +32,7 @@
       invitaTitulo: "¿Conocen otro uso o un nombre tradicional?",
       invitaTexto: "Si en su familia o en su centro conocen otro nombre canario o un uso tradicional de alguna de estas especies, escríbannos a <a href=\"mailto:tenerife.ambiental-res@barcelo.com\">tenerife.ambiental-res@barcelo.com</a> y lo añadiremos citando la fuente.",
       pie1: "Más recursos para el aula en <a href=\"https://sanblasreservaambiental.org/materiales/\">Materiales de San Blas</a>.",
-      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Tenerife. Imágenes de plantas y aves: guías de campo de San Blas Reserva Ambiental. Fotos de iNaturalist: de sus autores, con la licencia indicada en cada ficha."
+      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Tenerife. Imágenes de plantas: guía de campo de San Blas Reserva Ambiental. Fotos de aves y de iNaturalist: de sus autores, con la licencia indicada en cada ficha."
     },
     en: {
       antetitulo: "San Blas Environmental Reserve · Tenerife",
@@ -66,7 +66,7 @@
       invitaTitulo: "Do you know another use or a traditional name?",
       invitaTexto: "If you know another Canarian name or a traditional use for any of these species, write to us at <a href=\"mailto:tenerife.ambiental-res@barcelo.com\">tenerife.ambiental-res@barcelo.com</a> and we will add it, citing the source.",
       pie1: "More classroom resources at <a href=\"https://sanblasreservaambiental.org/materiales/\">San Blas materials</a> (in Spanish).",
-      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Tenerife. Plant and bird images: San Blas Reserva Ambiental field guides. iNaturalist photos: by their authors, under the licence shown on each profile."
+      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Tenerife. Plant images: San Blas Reserva Ambiental field guide. Bird and iNaturalist photos: by their authors, under the licence shown on each profile."
     },
     de: {
       antetitulo: "Umweltreservat San Blas · Teneriffa",
@@ -100,7 +100,7 @@
       invitaTitulo: "Kennen Sie eine andere Nutzung oder einen traditionellen Namen?",
       invitaTexto: "Wenn Sie einen weiteren kanarischen Namen oder eine traditionelle Nutzung einer dieser Arten kennen, schreiben Sie uns an <a href=\"mailto:tenerife.ambiental-res@barcelo.com\">tenerife.ambiental-res@barcelo.com</a> – wir ergänzen sie mit Quellenangabe.",
       pie1: "Weitere Unterrichtsmaterialien unter <a href=\"https://sanblasreservaambiental.org/materiales/\">Materialien San Blas</a> (auf Spanisch).",
-      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Teneriffa. Pflanzen- und Vogelbilder: Feldführer von San Blas Reserva Ambiental. iNaturalist-Fotos: von ihren Urhebern, unter der jeweils angegebenen Lizenz."
+      pie2: "San Blas Reserva Ambiental · San Miguel de Abona, Teneriffa. Pflanzenbilder: Feldführer von San Blas Reserva Ambiental. Vogel- und iNaturalist-Fotos: von ihren Urhebern, unter der jeweils angegebenen Lizenz."
     }
   };
 

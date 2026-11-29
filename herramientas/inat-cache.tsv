@@ -5,41 +5,41 @@ taxon_id	cientifico	subtaxones	grupo_inat	nombre_es	nombre_en	nombre_de	establec
 3901	Numenius phaeopus		Aves	Zarapito trinador euroasiático	Eurasian Whimbrel	Regenbrachvogel	native	1	1	1	2021-12-12	2021-12-12	588065881	cc-by-sa	jpg	(c) Pierre Dalous, some rights reserved (CC BY-SA)	0
 4381	Larus fuscus		Aves	Gaviota Sombría	Lesser Black-backed Gull	Heringsmöwe	native	1	1	1	2022-09-10	2022-09-10	681433628	cc-by-nc	jpg	(c) Niall Perrins, some rights reserved (CC BY-NC)	0
 4943	Egretta garzetta		Aves	Garceta común	Little Egret	Seidenreiher	native	1	1	1	2024-03-19	2026-03-01	205293169	cc-by	jpg	(c) Bengt Nyman, some rights reserved (CC BY)	0
-7068	Tadorna ferruginea		Aves	Tarro canelo	Ruddy Shelduck	Rostgans	introduced	2	2	2	2018-04-24	2026-05-06	118676181	cc-by	jpg	(c) egorbirder, some rights reserved (CC BY)	0
+7068	Tadorna ferruginea		Aves	Tarro canelo	Ruddy Shelduck	Rostgans	introduced	2	2	1	2018-04-24	2026-05-06	118676181	cc-by	jpg	(c) egorbirder, some rights reserved (CC BY)	0
 13688	Motacilla cinerea		Aves	lavandera cascadeña	Grey Wagtail	Gebirgsstelze	native	1	1	1	2022-10-28	2022-10-28	849468	cc-by-nc	jpg	(c) kellyr115, some rights reserved (CC BY-NC)	0
 13738	Anthus berthelotii	Anthus berthelotii berthelotii	Aves	Bisbita Caminero	Berthelot's Pipit	Kanarenpieper		3	3	3	2022-09-10	2026-05-06	340539401	cc-by-nc	jpg	(c) John D Reynolds, some rights reserved (CC BY-NC)	0
 13854	Passer hispaniolensis		Aves	Gorrión Moruno	Spanish Sparrow	Weidensperling		1	1	1	2022-09-10	2022-09-10	620387040	cc-by-nc-sa	jpg	(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)	0
-35995	Gallotia galloti		Reptilia	Lagarto Tizón	Tenerife Lizard	Kanareneidechse		7	7	5	2022-09-10	2026-09-08	84926950	cc-by	jpeg	(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)	0
+35995	Gallotia galloti		Reptilia	Lagarto Tizón	Tenerife Lizard	Kanareneidechse		7	3	4	2022-09-10	2026-09-08	84926950	cc-by	jpeg	(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)	0
 39659	Chelonia mydas		Reptilia	Tortuga verde	Green Sea Turtle	Grüne Meeresschildkröte		1	1	1	2014-09-21	2014-09-21	197457958	cc-by-nc	jpg	(c) MARC MARTIN SOLA, some rights reserved (CC BY-NC)	1
 47898	Opuntia stricta		Plantae	Nopal de caballo	shell mound pricklypear	Steifer Feigenkaktus	introduced	2	2	2	2019-09-18	2026-03-01	60632	cc-by-nc-sa	jpg	(c) Tony Rodd, some rights reserved (CC BY-NC-SA)	0
 49315	Octopus vulgaris		Mollusca	Gewone octopus	Gewone octopus	Gewone octopus		1	1	1	2024-07-25	2024-07-25	166419253	cc-by-nc-nd	jpeg	(c) Susanne Spindler, some rights reserved (CC BY-NC-ND)	1
 52053	Ischnura senegalensis		Insecta	Azulillo austral	Common Bluetail	Senegal-Pechlibelle		5	5	1	2026-03-01	2026-03-01	273155036	cc-by-nc	jpg	(c) Charné Bornman, some rights reserved (CC BY-NC)	0
-58392	Typha domingensis		Plantae	Tule	southern cattail			2	1	2	2026-02-11	2026-03-01	397135600	cc-by-nc	jpeg	(c) Todd Fitzgerald, some rights reserved (CC BY-NC)	0
-71191	Mesembryanthemum nodiflorum		Plantae	Flor de hielo delgada mediterránea	Slender Iceplant	Knotenblütige Mittagsblume		3	3	3	2006-04-28	2025-07-12	31465	cc-by-nc-sa	jpg	(c) randomtruth, some rights reserved (CC BY-NC-SA)	0
+58392	Typha domingensis		Plantae	Tule	southern cattail			1	1	1	2026-02-11	2026-02-11	397135600	cc-by-nc	jpeg	(c) Todd Fitzgerald, some rights reserved (CC BY-NC)	0
+71191	Mesembryanthemum nodiflorum		Plantae	Flor de hielo delgada mediterránea	Slender Iceplant	Knotenblütige Mittagsblume		3	3	2	2006-04-28	2025-07-12	31465	cc-by-nc-sa	jpg	(c) randomtruth, some rights reserved (CC BY-NC-SA)	0
 75771	Bituminaria bituminosa		Plantae	trébol hediondo	arabian pea	Harzklee		1	1	1	2023-03-04	2023-03-04	385551323	cc-by-nc	jpeg	(c) eugenevs, some rights reserved (CC BY-NC)	0
 76590	Cyperus laevigatus		Plantae		Smooth Flatsedge			1	0	1	2026-02-11	2026-02-11	24357266	cc-by-nc	jpg	(c) FOSTER, some rights reserved (CC BY-NC)	0
 77159	Frankenia pulverulenta		Plantae		Annual Sea-heath	Staubige Frankenie		1	1	1	2022-11-27	2023-04-25	192512825	cc-by-nc-sa	jpg	(c) Jonathan Coffin, some rights reserved (CC BY-NC-SA)	0
-85030	Crocothemis erythraea		Insecta	Vigilante escarlata	Broad Scarlet	Feuerlibelle	native	2	2	2	2018-01-31	2026-03-01	539212346	cc-by-nc	jpg	(c) Erland Refling Nielsen, some rights reserved (CC BY-NC)	0
+85030	Crocothemis erythraea		Insecta	Vigilante escarlata	Broad Scarlet	Feuerlibelle	native	2	2	1	2018-01-31	2026-03-01	539212346	cc-by-nc	jpg	(c) Erland Refling Nielsen, some rights reserved (CC BY-NC)	0
 94041	Anax ephippiger		Insecta	Emperador errante	Vagrant Emperor	Schabrackenlibelle		1	1	1	2024-12-30	2024-12-30	1874657	cc-by-nc-nd	jpg	(c) rmfelix, some rights reserved (CC BY-NC-ND)	0
 94048	Anax parthenope		Insecta	Emperador pardo	Lesser Emperor	Kleine Königslibelle		1	1	1	2026-03-01	2026-03-01	245142794	cc-by-nc-nd	jpg	(c) simben, some rights reserved (CC BY-NC-ND)	0
 107953	Orthetrum chrysostigma		Insecta	Centinela esbelta	Epaulet Skimmer	Rahmstreif-Blaupfeil		1	1	1	2026-03-01	2026-03-01	462988	cc-by-nc	jpg	(c) Greg Lasley, some rights reserved (CC BY-NC)	0
 112860	Sparisoma cretense		Actinopterygii	Vieja canaria	European Parrotfish	Europäischer Papageifisch		1	1	1	2024-10-28	2024-10-28	82455367	cc-by-nc	jpeg	(c) Nicolas Lagière, some rights reserved (CC BY-NC)	1
-113507	Sympetrum fonscolombii		Insecta	Alguacil común	Red-veined Darter	Frühe Heidelibelle	native	2	2	2	2014-07-31	2026-03-01	59689076	cc-by-nc	jpg	(c) elisabraz, some rights reserved (CC BY-NC)	0
-123810	Pontia daplidice		Insecta	blanquiverdosa	Bath White	Westlicher Resedafalter	native	2	2	2	2019-07-22	2026-03-01	24300050	cc-by	jpeg	(c) Andrea Battisti, some rights reserved (CC BY)	0
+113507	Sympetrum fonscolombii		Insecta	Alguacil común	Red-veined Darter	Frühe Heidelibelle	native	2	2	1	2014-07-31	2026-03-01	59689076	cc-by-nc	jpg	(c) elisabraz, some rights reserved (CC BY-NC)	0
+123810	Pontia daplidice		Insecta	blanquiverdosa	Bath White	Westlicher Resedafalter	native	2	2	1	2019-07-22	2026-03-01	24300050	cc-by	jpeg	(c) Andrea Battisti, some rights reserved (CC BY)	0
 124590	Sphingonotus rubescens		Insecta		Desert Sand Grasshopper	Wüsten-Sandschrecke		2	2	1	2026-03-01	2026-03-01	3160727	cc-by-nc	jpg	(c) Paul Cools, some rights reserved (CC BY-NC)	0
 130672	Aizoon canariense		Plantae		African Baconfig	Kanaren-Eiskraut		2	2	2	2004-02-26	2026-04-28	14392424	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	0
 143529	Philanthus triangulum		Insecta	Avispa lobo	European beewolf	Bienenwolf		1	1	1	2024-12-29	2024-12-29	223905349	cc-by-nc	jpeg	(c) aga-ma, some rights reserved (CC BY-NC)	0
 199408	Cenchrus ciliaris		Plantae	pasto buffel	buffelgrass	Bewimpertes Federborstengras		1	0	1	2026-03-01	2026-03-01	138257865	cc0	jpeg	no rights reserved	0
 199614	Fagonia cretica		Plantae	abrojo de Creta	Virgin's Mantle	Kretische Fagonie		2	1	1	2026-01-20	2026-04-22	473437104	cc-by-nc	jpeg	(c) faluke, some rights reserved (CC BY-NC)	0
-336806	Kleinia neriifolia		Plantae	verode	Canary Islands Candle-Plant	Oleanderblättrige Kleinie		5	5	5	2008-01-26	2026-03-01	69547113	cc-by-nc	jpeg	(c) Sylvain Piry, some rights reserved (CC BY-NC)	0
+336806	Kleinia neriifolia		Plantae	verode	Canary Islands Candle-Plant	Oleanderblättrige Kleinie		5	5	4	2008-01-26	2026-03-01	69547113	cc-by-nc	jpeg	(c) Sylvain Piry, some rights reserved (CC BY-NC)	0
 336807	Euphorbia canariensis		Plantae		Canary Island Spurge	Kanarenwolfsmilch		1	1	1	2008-01-26	2026-03-01	1918206	cc-by-nc	JPG	(c) Cesar Pollo, some rights reserved (CC BY-NC)	0
-343436	Euphorbia lamarckii		Plantae		Lamarck's Spurge	Lamarck-Wolfsmilch		4	4	4	2008-01-26	2026-03-01	2595007	cc-by-nc	JPG	(c) stefanodirektor, some rights reserved (CC BY-NC)	0
+343436	Euphorbia lamarckii		Plantae		Lamarck's Spurge	Lamarck-Wolfsmilch		4	3	4	2008-01-26	2026-03-01	2595007	cc-by-nc	JPG	(c) stefanodirektor, some rights reserved (CC BY-NC)	0
 343438	Periploca laevigata		Plantae	Cornical	Hallab	Glatte Baumschlinge		1	1	1	2008-01-26	2008-01-26	249965806	cc-by	jpeg	(c) Jens-Christian Svenning, some rights reserved (CC BY)	0
 347783	Lycium intricatum		Plantae		Southern Boxthorn	Sparriger Bocksdorn		1	1	1	2024-05-14	2024-05-14	287030239	cc-by-nc	jpeg	(c) faluke, some rights reserved (CC BY-NC)	0
 370735	Launaea arborescens		Plantae	Aulaga	Mol-albina	Strauch-Dornlattich		1	1	1	2008-01-26	2008-01-26	596109982	cc-by-nc	jpg	(c) hasenzahn, some rights reserved (CC BY-NC)	0
 430581	Cenchrus setaceus		Plantae	Zacate africano	Fountain Grass	Afrikanisches Lampenputzergras	introduced	2	2	2	2008-01-26	2024-05-14	6748173	cc-by-nc	jpg	(c) btburke, some rights reserved (CC BY-NC)	0
 433483	Colletes moricei		Insecta		Morice's Cellophane Bee			1	1	1	2023-03-29	2023-03-29	121581911	cc-by-nc	jpg	(c) Gustavo Peña, some rights reserved (CC BY-NC)	1
-467314	Euphorbia balsamifera		Plantae	Tabaiba dulce	balsam spurge	Balsam-Wolfsmilch		5	5	5	2008-01-26	2026-02-11	176891621	cc-by-nc	jpeg	(c) lougarou, some rights reserved (CC BY-NC)	0
+467314	Euphorbia balsamifera		Plantae	Tabaiba dulce	balsam spurge	Balsam-Wolfsmilch		5	5	3	2008-01-26	2026-02-11	176891621	cc-by-nc	jpeg	(c) lougarou, some rights reserved (CC BY-NC)	0
 467463	Cosentinia vellea	Cosentinia vellea bivalens	Plantae		Scaly Lip Fern	Wolliger Pelzfarn		1	1	1	2008-01-26	2008-01-26	253756052	cc-by-nc	jpeg	(c) Christian Gilli, some rights reserved (CC BY-NC)	0
 467538	Salvia aegyptiaca		Plantae	conservilla	Egyptian sage			1	1	1	2008-01-26	2008-01-26	64692523	cc-by-nc	jpg	(c) Paige Duvenage, some rights reserved (CC BY-NC)	0
 490494	Limonium pectinatum		Plantae			Kammförmige Strandflieder		2	2	2	2022-11-27	2024-05-14	3182020	cc-by-nc	jpg	(c) Paul Cools, some rights reserved (CC BY-NC)	0
@@ -50,13 +50,13 @@ taxon_id	cientifico	subtaxones	grupo_inat	nombre_es	nombre_en	nombre_de	establec
 559070	Lanius excubitor	Lanius excubitor koenigi	Aves	Alcaudón Norteño	Great Gray Shrike	Raubwürger		1	1	1	2008-02-26	2022-10-28	137178343	cc-by-nc	jpg	(c) Дмитрий Осипов, some rights reserved (CC BY-NC)	0
 564198	Ischiodon aegyptius		Insecta		Epauletted Hover Fly			1	1	1	2026-03-01	2026-03-01	324219431	cc-by-nc	jpeg	(c) Jacobo Krauel, some rights reserved (CC BY-NC)	0
 623587	Polycarpaea nivea		Plantae			Schneeweiße Vielfrucht		1	0	1	2026-03-01	2026-03-01	226872274	cc-by-nc	jpeg	(c) W. Larry Sward, some rights reserved (CC BY-NC)	0
-627397	Plocama pendula		Plantae			Pendelstroh		8	8	5	2008-01-26	2026-03-01	173875597	cc-by	jpeg	(c) gwynmwilliams, some rights reserved (CC BY)	0
-633975	Schizogyne sericea		Plantae	Salado Blanco	salado	Seidenhaarige Schlitznarbe		3	3	3	2008-01-26	2026-07-09					0
+627397	Plocama pendula		Plantae			Pendelstroh		8	8	3	2008-01-26	2026-03-01	173875597	cc-by	jpeg	(c) gwynmwilliams, some rights reserved (CC BY)	0
+633975	Schizogyne sericea		Plantae	Salado Blanco	salado	Seidenhaarige Schlitznarbe		3	3	2	2008-01-26	2026-07-09					0
 700604	Leptochilus cruentatus		Insecta					1	1	1	2026-03-01	2026-03-01	14313219	cc-by-sa	jpg	(c) Juan Emilio, some rights reserved (CC BY-SA)	0
 700606	Forsskaolea angustifolia		Plantae			Schmalblättrige Forsskaolea		1	1	1	2008-01-26	2008-01-26	14288059	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	0
 700659	Marcetella moquiniana		Plantae	Palo de sangre		Moquin-Marcetella		1	1	1	2024-03-08	2024-03-08	14294854	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	1
 700986	Campylanthus salsoloides		Plantae	Romero marino		Kanaren-Krummblüte		1	1	1	2008-01-26	2008-01-26	541652380	cc-by-nc	jpg	(c) Jorge Calvo Yuste, some rights reserved (CC BY-NC)	0
-701053	Cneorum pulverulentum		Plantae			Staubiger Zeiland		1	1	1	2024-05-14	2024-05-14	14392550	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	0
+701053	Cneorum pulverulentum		Plantae			Staubiger Zeiland		3	1	1	2024-05-14	2026-11-25	14392550	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	0
 701232	Reseda scoparia		Plantae			Besen-Resede		4	2	3	2008-01-26	2026-03-01	487391096	cc-by-nc	jpg	(c) Jorge Calvo Yuste, some rights reserved (CC BY-NC)	0
 701234	Sonchus capillaris		Plantae					1	0	1	2008-01-26	2008-01-26	14420376	cc-by	jpeg	(c) Daniel Cahen, some rights reserved (CC BY)	0
 712363	Bosea yervamora		Plantae					1	1	1	2024-06-06	2024-06-06	112366535	cc-by-nc	jpeg	(c) Felix Riegel, some rights reserved (CC BY-NC)	0
