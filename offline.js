@@ -1,7 +1,7 @@
 /* Generado por herramientas/generar_offline.py — no editar a mano. */
 self.OFFLINE = {
- "version": "9040acc1fab3",
- "bytes": 7181194,
+ "version": "f6c2cc47fa5a",
+ "bytes": 7183047,
  "archivos": [
   "./",
   "index.html",
@@ -9,6 +9,7 @@ self.OFFLINE = {
   "datos.js",
   "datos-inat.js",
   "taxonomia.js",
+  "distribucion.js",
   "catalogo.js",
   "offline.js",
   "manifest.webmanifest",
