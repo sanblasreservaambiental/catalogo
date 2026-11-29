@@ -863,9 +863,9 @@ window.INAT = {
    "foto": {
     "src": "img/inat/1289469.jpg",
     "tipo": "foto",
-    "credito": "(c) Paul Cools, some rights reserved (CC BY-NC)",
+    "credito": "(c) Tânia Araújo, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/3177612"
+    "url": "https://www.inaturalist.org/photos/14066697"
    }
   },
   {
@@ -1332,11 +1332,11 @@ window.INAT = {
     "nativa"
    ],
    "foto": {
-    "src": "img/inat/13854.jpg",
+    "src": "img/inat/13854.jpeg",
     "tipo": "foto",
-    "credito": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)",
-    "licencia": "cc-by-nc-sa",
-    "url": "https://www.inaturalist.org/photos/620387040"
+    "credito": "(c) Christoph Moning, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "url": "https://www.inaturalist.org/photos/98727834"
    }
   },
   {
@@ -1589,9 +1589,9 @@ window.INAT = {
    "foto": {
     "src": "img/inat/43151.jpg",
     "tipo": "foto",
-    "credito": "(c) iwo2022, some rights reserved (CC BY-NC)",
-    "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/475508560"
+    "credito": "(c) Alexis Lours, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "url": "https://www.inaturalist.org/photos/137362674"
    }
   },
   {
@@ -1613,11 +1613,11 @@ window.INAT = {
     "vista-reserva"
    ],
    "foto": {
-    "src": "img/inat/73966.jpg",
+    "src": "img/inat/73966.jpeg",
     "tipo": "foto",
-    "credito": "(c) Pablo Pozo, some rights reserved (CC BY-NC)",
+    "credito": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/537950094"
+    "url": "https://www.inaturalist.org/photos/73374390"
    }
   }
  ]

@@ -51,6 +51,10 @@ o CC BY-NC-SA), elegidas a mano y, siempre que se pudo, tomadas en el sur de Ten
 editar esa línea, bajar `https://inaturalist-open-data.s3.amazonaws.com/photos/<número>/medium.<ext>`
 a `img/<ficha>.jpg` y poner los mismos datos en la `foto` de esa ave en `datos.js`.
 
+Las especies que solo salen de iNaturalist (perenquén, conejo, curruca tomillera, gorrión moruno…)
+pueden llevar una foto fija en `ajustes-inat.json` → `fotos` (por `taxon_id`). Son las mismas fotos que
+las guías impresas de materiales (`guias/herramientas/fotos.tsv`), para que coincidan.
+
 ## Distribución
 
 Cada ficha muestra dos filas:

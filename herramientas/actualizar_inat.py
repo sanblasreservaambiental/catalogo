@@ -259,6 +259,10 @@ def generar(aj):
         if f["taxon_id"] in aj.get("anadir", {}):
             estatus.append("vista-reserva")
         foto = None
+        # Fotos elegidas a mano (las mismas que en las guías impresas)
+        fija = aj.get("fotos", {}).get(f["taxon_id"])
+        if fija:
+            f = {**f, **fija}
         nombre_final = aj.get("alias", {}).get(cient, cient)
         if f["licencia"] in LICENCIAS and f["foto_id"] and " ".join(nombre_final.lower().split()[:2]) not in propias:
             ext = f["ext"] or "jpg"
