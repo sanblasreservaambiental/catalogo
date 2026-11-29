@@ -1571,7 +1571,7 @@ window.INAT = {
    "taxon_id": 43151,
    "cientifico": "Oryctolagus cuniculus",
    "nombre": {
-    "es": "Conejo",
+    "es": "Conejo europeo",
     "en": "European Rabbit",
     "de": "Wildkaninchen"
    },
