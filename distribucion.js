@@ -62,6 +62,7 @@ window.ISLAS = {
  "octopus vulgaris": "HPGTCFL",
  "opuntia stricta": "C",
  "orthetrum chrysostigma": "HPGTCF",
+ "oryctolagus cuniculus": "HPGTCFL",
  "passer hispaniolensis": "HPGTCFL",
  "patellifolia procumbens": "HPGTCFL",
  "periploca laevigata": "HPGTCFL",
@@ -483,6 +484,13 @@ window.MUNDO = {
    "AFS",
    "ASO",
    "NAF"
+  ]
+ },
+ "oryctolagus cuniculus": {
+  "fuente": "Origen nativo: península ibérica y suroeste de Francia (Wikipedia en inglés, «European rabbit», consultada el 29-11-2026). Introducido en Canarias (BDBC: introducido seguro invasor).",
+  "nota": "Para las introducidas se muestra el origen, no dónde se ha introducido.",
+  "regiones": [
+   "EU"
   ]
  },
  "passer hispaniolensis": {

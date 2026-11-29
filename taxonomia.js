@@ -70,6 +70,7 @@ window.TAXONOMIA = {
 "octopus vulgaris": {"reino": ["Animalia", "animales"], "clase": ["Cephalopoda", "cefalópodos"], "orden": ["Octopoda", "pulpos"], "familia": ["Octopodidae", "pulpos"]},
 "opuntia stricta": {"reino": ["Plantae", "plantas"], "clase": ["Magnoliopsida", "dicotiledóneas"], "orden": ["Caryophyllales", "cactus, claveles y afines"], "familia": ["Cactaceae", "cactáceas"]},
 "orthetrum chrysostigma": {"reino": ["Animalia", "animales"], "clase": ["Insecta", "insectos"], "orden": ["Odonata", "libélulas y caballitos del diablo"], "familia": ["Libellulidae", "libélulas"]},
+"oryctolagus cuniculus": {"reino": ["Animalia", "animales"], "clase": ["Mammalia", ""], "orden": ["Lagomorpha", ""], "familia": ["Leporidae", ""]},
 "passer hispaniolensis": {"reino": ["Animalia", "animales"], "clase": ["Aves", "aves"], "orden": ["Passeriformes", "pájaros"], "familia": ["Passeridae", "gorriones"]},
 "patellifolia procumbens": {"reino": ["Plantae", "plantas"], "clase": ["Magnoliopsida", "dicotiledóneas"], "orden": ["Caryophyllales", "cactus, claveles y afines"], "familia": ["Amaranthaceae", "amarantáceas"]},
 "periploca laevigata": {"reino": ["Plantae", "plantas"], "clase": ["Magnoliopsida", "dicotiledóneas"], "orden": ["Gentianales", "cafetos, adelfas y afines"], "familia": ["Apocynaceae", "apocináceas"]},

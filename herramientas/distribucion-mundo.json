@@ -543,5 +543,12 @@
    "AZO"
   ],
   "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "oryctolagus cuniculus": {
+  "regiones": [
+   "EU"
+  ],
+  "fuente": "Origen nativo: península ibérica y suroeste de Francia (Wikipedia en inglés, «European rabbit», consultada el 29-11-2026). Introducido en Canarias (BDBC: introducido seguro invasor).",
+  "nota": "Para las introducidas se muestra el origen, no dónde se ha introducido."
  }
 }

@@ -56,7 +56,8 @@
     "Patellifolia procumbens": "Marmojaya",
     "Polycarpaea nivea": "Saladillo blanco",
     "Passer hispaniolensis": "Gorrión moruno",
-    "Tarentola delalandii": "Perenquén canario"
+    "Tarentola delalandii": "Perenquén canario",
+    "Oryctolagus cuniculus": "Conejo"
   },
   "estatus": {
     "Gallotia galloti": [
@@ -227,6 +228,10 @@
     ],
     "Tarentola delalandii": [
       "endemica-canaria"
+    ],
+    "Oryctolagus cuniculus": [
+      "introducida",
+      "invasora"
     ]
   },
   "nombres_rangos": {
@@ -358,7 +363,8 @@
   "anadir": {
     "_nota": "Especies vistas en San Blas por el equipo de la reserva aunque no tengan observaciones en iNaturalist dentro de la zona (taxon_id de iNaturalist).",
     "1364040": "Camponotus feae",
-    "73966": "Tarentola delalandii"
+    "73966": "Tarentola delalandii",
+    "43151": "Oryctolagus cuniculus"
   },
   "_fuente_estatus": "Endemicidad, origen y nombres comunes revisados el 23 nov 2026 con el Banco de Datos de Biodiversidad de Canarias (biodiversidadcanarias.es); copia de su exportación en herramientas/bdbc-especies.csv (UTF-8, separada por «;»).",
   "_fuente_tenerife": "Endemismos exclusivos de Tenerife: listado de plantas vasculares de endemicascanarias.com que pasó el usuario el 23 nov 2026."

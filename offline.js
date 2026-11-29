@@ -1,7 +1,7 @@
 /* Generado por herramientas/generar_offline.py — no editar a mano. */
 self.OFFLINE = {
- "version": "23de89660bb4",
- "bytes": 7200381,
+ "version": "048cfba73e23",
+ "bytes": 7283194,
  "archivos": [
   "./",
   "index.html",
@@ -67,6 +67,7 @@ self.OFFLINE = {
   "img/inat/35995.jpeg",
   "img/inat/39659.jpg",
   "img/inat/430581.jpg",
+  "img/inat/43151.jpg",
   "img/inat/433478.jpg",
   "img/inat/433483.jpg",
   "img/inat/467463.jpeg",
