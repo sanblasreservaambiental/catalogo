@@ -1547,7 +1547,7 @@ window.INAT = {
    "taxon_id": 1364040,
    "cientifico": "Camponotus feae",
    "nombre": {
-    "es": "Hormiga carpintera"
+    "es": "Hormigón de tabaibas"
    },
    "grupo": "insectos",
    "observaciones": 0,

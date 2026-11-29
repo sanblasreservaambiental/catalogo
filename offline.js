@@ -1,7 +1,7 @@
 /* Generado por herramientas/generar_offline.py — no editar a mano. */
 self.OFFLINE = {
- "version": "1ed3f7bd54a3",
- "bytes": 7014058,
+ "version": "f350db350073",
+ "bytes": 7014061,
  "archivos": [
   "./",
   "index.html",
