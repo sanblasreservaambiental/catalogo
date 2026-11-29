@@ -134,6 +134,10 @@ h1{font:650 clamp(2.3rem,6.5vw,4rem)/1.02 var(--serif);margin:0 0 16px;letter-sp
 .miniatura.lamina{background:#fff}
 .miniatura.lamina img{object-fit:contain;padding:12px}
 .tarjeta:hover .miniatura img{transform:scale(1.04)}
+/* Fotos marcadas «entera»: se ven completas (sin cortar colas) sobre la misma foto desenfocada */
+.miniatura.entera{position:relative}
+.miniatura.entera::before{content:"";position:absolute;inset:-20px;background:var(--foto-fondo,none) center/cover;filter:blur(16px) saturate(1.1);opacity:.6}
+.miniatura.entera img{position:relative;object-fit:contain}
 .sinfoto{display:grid;place-items:center;height:100%;color:var(--suave);font-size:.9rem}
 .cuerpo{display:flex;flex-direction:column;gap:4px;padding:14px 16px 16px;flex:1;width:100%}
 .cuerpo h3{font:600 1.18rem/1.2 var(--serif);margin:0}

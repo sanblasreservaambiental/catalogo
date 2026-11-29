@@ -278,6 +278,8 @@ def generar(aj):
             if ruta:
                 foto = {"src": ruta, "tipo": "foto", "credito": f["credito"], "licencia": f["licencia"],
                         "url": f"https://www.inaturalist.org/photos/{f['foto_id']}"}
+                if fija and fija.get("entera"):
+                    foto["entera"] = True
         salida.append({"taxon_id": int(f["taxon_id"]), "cientifico": nombre_final,
                        "nombre": nombre, "grupo": GRUPO.get(f["grupo_inat"], "otros"),
                        "observaciones": int(f["observaciones"]), "investigacion": int(f["investigacion"]),

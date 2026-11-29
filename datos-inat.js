@@ -44,9 +44,10 @@ window.INAT = {
    "foto": {
     "src": "img/inat/35995.jpeg",
     "tipo": "foto",
-    "credito": "(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)",
-    "licencia": "cc-by",
-    "url": "https://www.inaturalist.org/photos/84926950"
+    "credito": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
+    "licencia": "cc-by-nc",
+    "url": "https://www.inaturalist.org/photos/315334223",
+    "entera": true
    }
   },
   {
@@ -1615,9 +1616,9 @@ window.INAT = {
    "foto": {
     "src": "img/inat/73966.jpeg",
     "tipo": "foto",
-    "credito": "(c) Sébastien SANT, some rights reserved (CC BY-NC)",
+    "credito": "(c) henne_, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/73374390"
+    "url": "https://www.inaturalist.org/photos/345861654"
    }
   }
  ]

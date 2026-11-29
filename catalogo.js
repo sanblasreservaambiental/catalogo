@@ -260,7 +260,8 @@
     const img = e.foto && e.foto.src
       ? `<img loading="lazy" src="${e.foto.src}" alt="">`
       : `<span class="sinfoto">${tr(GRUPOS[e.grupo])}</span>`;
-    b.innerHTML = `<span class="miniatura ${e.foto && e.foto.tipo === "lamina" ? "lamina" : ""}">${img}</span>
+    const entera = e.foto && e.foto.entera;
+    b.innerHTML = `<span class="miniatura ${e.foto && e.foto.tipo === "lamina" ? "lamina" : ""}${entera ? " entera" : ""}"${entera ? ` style="--foto-fondo:url('${e.foto.src}')"` : ""}>${img}</span>
       <span class="cuerpo"><h3></h3><p class="cientifico"></p><p class="rango" hidden></p><span class="meta">${chips(e)}</span></span>`;
     b.querySelector("h3").textContent = nombre(e);
     if (vistos.has(e.id)) { b.classList.add("visto"); b.appendChild(marcaVisto()); b.setAttribute("aria-label", `${nombre(e)} · ${T[lang].visto}`); }

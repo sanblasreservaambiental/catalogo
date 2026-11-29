@@ -288,7 +288,7 @@ window.ESPECIES = [
   id: "tarro-canelo", grupo: "aves", cientifico: "Tadorna ferruginea",
   nombre: { es: "Tarro canelo", en: "Ruddy shelduck", de: "Rostgans" },
   estatus: ["nativa"],
-  foto: { src: "img/tarro-canelo.jpg", tipo: "foto", credito: "(c) egorbirder, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/118676181" },
+  foto: { src: "img/tarro-canelo.jpg", tipo: "foto", credito: "(c) egorbirder, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/118676181", entera: true },
   descripcion: {
     es: "Pato grande de color canela anaranjado, con la cabeza más clara y las alas blancas y negras que se ven al volar. Llegó por sí solo a Fuerteventura a finales del siglo XX y desde allí se ha ido viendo en otras islas, en charcas y embalses.",
     en: "A large orange-cinnamon duck with a paler head and black-and-white wings visible in flight. It colonised Fuerteventura on its own at the end of the 20th century and has since been seen on other islands, at ponds and reservoirs.",
@@ -368,7 +368,7 @@ window.ESPECIES = [
   id: "garza-real", grupo: "aves", cientifico: "Ardea cinerea",
   nombre: { es: "Garza real", en: "Grey heron", de: "Graureiher" },
   estatus: ["invernante"],
-  foto: { src: "img/garza-real.jpg", tipo: "foto", credito: "no rights reserved (CC0)", licencia: "cc0", url: "https://www.inaturalist.org/photos/521232038" },
+  foto: { src: "img/garza-real.jpg", tipo: "foto", credito: "no rights reserved (CC0)", licencia: "cc0", url: "https://www.inaturalist.org/photos/521232038", entera: true },
   descripcion: {
     es: "Garza grande y gris, de cuello largo y pico amarillo en forma de puñal, con una ceja negra que termina en un penacho. Se queda inmóvil mucho rato en la orilla del mar o de las charcas esperando a que pase un pez. Vuela con el cuello recogido en forma de S.",
     en: "A large grey heron with a long neck, a dagger-like yellow bill and a black eyebrow ending in a plume. It stands motionless for a long time on the seashore or by ponds, waiting for a fish to pass. It flies with its neck folded in an S shape.",
@@ -544,7 +544,7 @@ window.ESPECIES = [
   id: "perdiz-moruna", grupo: "aves", cientifico: "Alectoris barbara koenigi",
   nombre: { es: "Perdiz moruna", en: "Barbary partridge", de: "Felsenhuhn" },
   estatus: ["introducida", "residente"],
-  foto: { src: "img/perdiz-moruna.jpg", tipo: "foto", credito: "(c) Carmelo López Abad, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/6244307" },
+  foto: { src: "img/perdiz-moruna.jpg", tipo: "foto", credito: "(c) Yves Bas, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/109526822" },
   descripcion: {
     es: "Perdiz de pico y patas rojas, flancos con rayas y un collar castaño salpicado de puntos blancos. Vive en laderas pedregosas con matorral y corre más que vuela. Fue traída a Canarias desde el norte de África hace siglos.",
     en: "A partridge with a red bill and legs, barred flanks and a chestnut collar dotted with white. It lives on stony, scrubby slopes and runs more than it flies. It was brought to the Canaries from North Africa centuries ago.",
