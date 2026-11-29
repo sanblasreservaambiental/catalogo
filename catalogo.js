@@ -16,7 +16,7 @@
       vaciaVistos: "Todavía no han marcado ninguna especie. Abran una ficha y pulsen «¿Lo han visto? Márquenlo».",
       borrarVistos: "Borrar las marcas para otra visita", borrarVistosSeguro: "¿Borrar todas las marcas de «visto» de este dispositivo?",
       nuevaVersion: "Hay una versión nueva del catálogo.", actualizar: "Actualizar",
-      nivel: "Nivel del alumnado", sinClasificar: "Sin clasificar", islasEt: "Islas", islasTodas: "todas las islas Canarias", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Tenerife", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "En el entorno de la reserva", litoralTxt: "Especies observadas en iNaturalist a menos de 750 m de San Blas pero fuera de la reserva: en el mar, la costa y los alrededores. Son especies limítrofes, no de la reserva.",
+      nivel: "Nivel del alumnado", sinClasificar: "Sin clasificar", fueraEt: "Fuera", origenEt: "Origen", soloCanarias: "Solo vive en Canarias", soloTenerife: "Solo vive en Tenerife", regiones: { MDR: "Madeira", SEL: "Salvajes", AZO: "Azores", CVI: "Cabo Verde", NAF: "Norte de África", EU: "Europa", ASO: "Oriente Próximo", AFS: "África subsahariana", ASI: "Resto de Asia", AME: "América", OCE: "Oceanía" }, islasEt: "Islas", islasTodas: "todas las islas Canarias", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Tenerife", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "En el entorno de la reserva", litoralTxt: "Especies observadas en iNaturalist a menos de 750 m de San Blas pero fuera de la reserva: en el mar, la costa y los alrededores. Son especies limítrofes, no de la reserva.",
       vistaTarjetas: "Tarjetas", vistaArbol: "Árbol", desplegar: "Desplegar todo", plegar: "Plegar todo", grupoEt: "Grupo",
       rangos: { reino: "Reino", clase: "Clase", orden: "Orden", familia: "Familia" },
       niveles: [
@@ -50,7 +50,7 @@
       vaciaVistos: "You have not ticked any species yet. Open a profile and tap “Did you see it? Tick it”.",
       borrarVistos: "Clear ticks for another visit", borrarVistosSeguro: "Clear every “seen” tick on this device?",
       nuevaVersion: "A new version of the catalogue is available.", actualizar: "Update",
-      nivel: "Student level", sinClasificar: "Unclassified", islasEt: "Islands", islasTodas: "all the Canary Islands", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Tenerife", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "Around the reserve", litoralTxt: "Species recorded on iNaturalist within 750 m of San Blas but outside the reserve: at sea, on the coast and nearby. They are neighbouring species, not part of the reserve.",
+      nivel: "Student level", sinClasificar: "Unclassified", fueraEt: "Elsewhere", origenEt: "Native to", soloCanarias: "Only in the Canary Islands", soloTenerife: "Only on Tenerife", regiones: { MDR: "Madeira", SEL: "Savage Islands", AZO: "Azores", CVI: "Cape Verde", NAF: "North Africa", EU: "Europe", ASO: "Middle East", AFS: "Sub-Saharan Africa", ASI: "Rest of Asia", AME: "Americas", OCE: "Oceania" }, islasEt: "Islands", islasTodas: "all the Canary Islands", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Tenerife", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "Around the reserve", litoralTxt: "Species recorded on iNaturalist within 750 m of San Blas but outside the reserve: at sea, on the coast and nearby. They are neighbouring species, not part of the reserve.",
       vistaTarjetas: "Cards", vistaArbol: "Tree", desplegar: "Expand all", plegar: "Collapse all", grupoEt: "Group",
       rangos: { reino: "Kingdom", clase: "Class", orden: "Order", familia: "Family" },
       niveles: [
@@ -84,7 +84,7 @@
       vaciaVistos: "Noch keine Art abgehakt. Öffnen Sie ein Porträt und tippen Sie auf „Gesehen? Abhaken“.",
       borrarVistos: "Häkchen für einen neuen Besuch löschen", borrarVistosSeguro: "Alle „Gesehen“-Häkchen auf diesem Gerät löschen?",
       nuevaVersion: "Eine neue Version des Katalogs ist verfügbar.", actualizar: "Aktualisieren",
-      nivel: "Lernstufe", sinClasificar: "Nicht zugeordnet", islasEt: "Inseln", islasTodas: "alle Kanarischen Inseln", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Teneriffa", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "Rund um das Reservat", litoralTxt: "Auf iNaturalist im Umkreis von 750 m um San Blas, aber außerhalb des Reservats beobachtete Arten: im Meer, an der Küste und in der Umgebung. Es sind Nachbararten, nicht Arten des Reservats.",
+      nivel: "Lernstufe", sinClasificar: "Nicht zugeordnet", fueraEt: "Außerdem", origenEt: "Herkunft", soloCanarias: "Nur auf den Kanaren", soloTenerife: "Nur auf Teneriffa", regiones: { MDR: "Madeira", SEL: "Selvagens", AZO: "Azoren", CVI: "Kap Verde", NAF: "Nordafrika", EU: "Europa", ASO: "Naher Osten", AFS: "Afrika südlich der Sahara", ASI: "Übriges Asien", AME: "Amerika", OCE: "Ozeanien" }, islasEt: "Inseln", islasTodas: "alle Kanarischen Inseln", islasN: { H: "El Hierro", P: "La Palma", G: "La Gomera", T: "Teneriffa", C: "Gran Canaria", F: "Fuerteventura", L: "Lanzarote" }, litoralTit: "Rund um das Reservat", litoralTxt: "Auf iNaturalist im Umkreis von 750 m um San Blas, aber außerhalb des Reservats beobachtete Arten: im Meer, an der Küste und in der Umgebung. Es sind Nachbararten, nicht Arten des Reservats.",
       vistaTarjetas: "Karten", vistaArbol: "Baum", desplegar: "Alle aufklappen", plegar: "Alle zuklappen", grupoEt: "Gruppe",
       rangos: { reino: "Reich", clase: "Klasse", orden: "Ordnung", familia: "Familie" },
       niveles: [
@@ -377,6 +377,48 @@
     $("#vacio").hidden = lista.length > 0;
   }
 
+  /* Distribución (opción C): las siete islas como círculos y, debajo, dónde más vive.
+     Islas: BDBC (presencia segura). Fuera: distribucion.js → MUNDO. */
+  const ORDEN_ISLAS = "HPGTCFL";
+  const ORDEN_REG = ["MDR", "SEL", "AZO", "CVI", "NAF", "EU", "ASO", "AFS", "ASI", "AME", "OCE"];
+  function distribucion(e) {
+    const caja = $("#ficha-dist"), k = clave(e.cientifico);
+    const isl = (window.ISLAS || {})[k] || "", mundo = (window.MUNDO || {})[k];
+    const est = e.estatus || [];
+    const endemica = est.includes("endemica-canaria") || est.includes("endemica-tenerife");
+    caja.innerHTML = "";
+    if (!isl && !mundo && !endemica) { caja.hidden = true; return; }
+    caja.hidden = false;
+    const fila = (et, titulo) => {
+      const f = document.createElement("div"); f.className = "fila-dist";
+      const s = document.createElement("span"); s.className = "et"; s.textContent = et;
+      if (titulo) s.title = titulo;
+      f.appendChild(s); caja.appendChild(f); return f;
+    };
+    if (isl) {
+      const f = fila(T[lang].islasEt);
+      f.setAttribute("aria-label", `${T[lang].islasEt}: ${[...isl].map(c => T[lang].islasN[c]).join(", ")}`);
+      for (const c of ORDEN_ISLAS) {
+        const i = document.createElement("span");
+        i.className = "isla" + (isl.includes(c) ? " si" : ""); i.textContent = c;
+        i.title = T[lang].islasN[c]; i.setAttribute("aria-hidden", "true");
+        f.appendChild(i);
+      }
+    }
+    if (endemica) {
+      const f = fila(T[lang].fueraEt);
+      const r = document.createElement("span"); r.className = "region solo";
+      r.textContent = est.includes("endemica-tenerife") ? T[lang].soloTenerife : T[lang].soloCanarias;
+      f.appendChild(r);
+    } else if (mundo && mundo.regiones && mundo.regiones.length) {
+      const f = fila(est.includes("introducida") ? T[lang].origenEt : T[lang].fueraEt, mundo.fuente);
+      ORDEN_REG.filter(r => mundo.regiones.includes(r)).forEach(r => {
+        const c = document.createElement("span"); c.className = "region"; c.textContent = T[lang].regiones[r];
+        f.appendChild(c);
+      });
+    }
+  }
+
   function abrir(e) {
     const d = $("#ficha");
     d.style.setProperty("--c", COLOR[e.grupo] || COLOR.otros);
@@ -393,9 +435,7 @@
       .map(l => `${l.toUpperCase()}: ${e.nombre[l]}`);
     $("#ficha-otros").textContent = otros.join(" · ");
     $("#ficha-estatus").innerHTML = chips(e);
-    const isl = (window.ISLAS || {})[clave(e.cientifico)], pi = $("#ficha-islas");
-    pi.hidden = !isl;
-    if (isl) pi.textContent = `${T[lang].islasEt}: ${isl.length === 7 ? T[lang].islasTodas : [...isl].map(c => T[lang].islasN[c]).join(", ")}`;
+    distribucion(e);
     const nota = (window.NOTAS || {})[clave(e.cientifico)], pn = $("#ficha-nota");
     pn.hidden = !nota; pn.textContent = nota ? tr(nota) : "";
     const x = taxo(e), tx = $("#ficha-taxonomia");

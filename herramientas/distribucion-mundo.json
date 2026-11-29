@@ -1,0 +1,547 @@
+{
+ "_leeme": "Distribución fuera de Canarias de cada especie no endémica de Canarias. Claves de región: MDR Madeira, SEL Salvajes, AZO Azores, CVI Cabo Verde, NAF norte de África, EU Europa, ASO Oriente Próximo, AFS África subsahariana, ASI resto de Asia, AME América, OCE Oceanía. Las endémicas de Canarias (BDBC) no necesitan entrada: la ficha dice «Solo vive en Canarias». Lo genera a mano quien actualiza; ver README, «Distribución». En animales, Madeira y Salvajes se separan por coordenadas (Salvajes: 29,9-30,3 N; 16,2-15,7 O).",
+ "euphorbia balsamifera": {
+  "regiones": [
+   "NAF"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "launaea arborescens": {
+  "regiones": [
+   "NAF",
+   "EU",
+   "CVI",
+   "MDR",
+   "AFS",
+   "ASO"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "schizogyne sericea": {
+  "regiones": [
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "aizoon canariense": {
+  "regiones": [
+   "NAF",
+   "AFS",
+   "CVI",
+   "ASO",
+   "MDR",
+   "ASI",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "periploca laevigata": {
+  "regiones": [
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026",
+  "nota": "WCVP (Kew) la limita a Canarias y Salvajes; Catalogue of Life (Euro+Med) la extiende al Mediterráneo. El BDBC la da como no endémica."
+ },
+ "cosentinia vellea": {
+  "regiones": [
+   "ASO",
+   "NAF",
+   "EU",
+   "CVI",
+   "AFS",
+   "MDR",
+   "ASI"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "polycarpaea nivea": {
+  "regiones": [
+   "AFS",
+   "NAF"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "patellifolia procumbens": {
+  "regiones": [
+   "NAF",
+   "EU",
+   "CVI",
+   "MDR",
+   "AFS",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026",
+  "nota": "WCVP la da también en el Mediterráneo occidental y norte de África, aunque el catálogo la marca como endemismo macaronésico."
+ },
+ "limonium pectinatum": {
+  "regiones": [
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "lycium intricatum": {
+  "regiones": [
+   "NAF",
+   "MDR",
+   "AFS",
+   "EU"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "mesembryanthemum crystallinum": {
+  "regiones": [
+   "NAF",
+   "EU",
+   "AFS",
+   "ASO",
+   "MDR",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "mesembryanthemum nodiflorum": {
+  "regiones": [
+   "NAF",
+   "EU",
+   "AFS",
+   "ASO",
+   "MDR",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "cyperus laevigatus": {
+  "regiones": [
+   "ASO",
+   "NAF",
+   "AFS",
+   "AME",
+   "EU",
+   "CVI",
+   "OCE",
+   "ASI",
+   "MDR"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "frankenia pulverulenta": {
+  "regiones": [
+   "ASO",
+   "EU",
+   "NAF",
+   "ASI",
+   "AZO",
+   "MDR",
+   "AFS",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "salvia aegyptiaca": {
+  "regiones": [
+   "ASO",
+   "NAF",
+   "CVI",
+   "AFS",
+   "ASI"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "drusa glandulosa": {
+  "regiones": [
+   "MDR",
+   "NAF",
+   "AFS"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "frankenia capitata": {
+  "regiones": [
+   "MDR",
+   "SEL"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "bituminaria bituminosa": {
+  "regiones": [
+   "EU",
+   "NAF",
+   "ASO",
+   "MDR",
+   "ASI"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "cenchrus setaceus": {
+  "regiones": [
+   "ASO",
+   "NAF",
+   "AFS"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "opuntia stricta": {
+  "regiones": [
+   "AME"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026",
+  "nota": "WCVP también cita Myanmar como nativo; se omite por dudoso (es una especie americana)."
+ },
+ "cenchrus ciliaris": {
+  "regiones": [
+   "ASO",
+   "NAF",
+   "AFS",
+   "ASI",
+   "CVI",
+   "EU"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "typha domingensis": {
+  "regiones": [
+   "ASO",
+   "AME",
+   "EU",
+   "NAF",
+   "ASI",
+   "AFS",
+   "AZO",
+   "CVI",
+   "OCE"
+  ],
+  "fuente": "Kew, World Checklist of Vascular Plants (WCVP) vía GBIF: distribución nativa, consultada el 29-11-2026"
+ },
+ "fagonia cretica": {
+  "regiones": [
+   "EU",
+   "NAF",
+   "SEL"
+  ],
+  "fuente": "Catalogue of Life (Euro+Med) vía GBIF, consultado el 29-11-2026"
+ },
+ "numenius phaeopus": {
+  "regiones": [
+   "EU",
+   "OCE",
+   "AFS",
+   "ASI",
+   "ASO",
+   "AME",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "tadorna ferruginea": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "ASO",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "egretta garzetta": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "OCE",
+   "AFS",
+   "ASO",
+   "NAF",
+   "AME",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "motacilla cinerea": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "ASO",
+   "MDR",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "anas platyrhynchos": {
+  "regiones": [
+   "AME",
+   "EU",
+   "OCE",
+   "ASI",
+   "ASO",
+   "AFS",
+   "NAF",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "lanius meridionalis": {
+  "regiones": [
+   "EU"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026",
+  "nota": "GBIF separa el alcaudón del norte de África y Canarias (L. excubitor koenigi en el BDBC); los registros son sobre todo de la península ibérica."
+ },
+ "ardea cinerea": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "AFS",
+   "ASO",
+   "NAF",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "anthus berthelotii": {
+  "regiones": [
+   "MDR",
+   "SEL"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026",
+  "nota": "Endemismo macaronésico: se quitan registros sueltos fuera de la Macaronesia."
+ },
+ "falco tinnunculus": {
+  "regiones": [
+   "EU",
+   "ASO",
+   "ASI",
+   "NAF",
+   "AFS",
+   "MDR"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "larus fuscus": {
+  "regiones": [
+   "EU",
+   "NAF",
+   "AME",
+   "AFS",
+   "ASO",
+   "ASI"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "gallinula chloropus": {
+  "regiones": [
+   "AME",
+   "EU",
+   "ASI",
+   "AFS",
+   "ASO",
+   "NAF",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "apus unicolor": {
+  "regiones": [
+   "MDR"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026",
+  "nota": "Endemismo macaronésico: se quitan registros sueltos fuera de la Macaronesia."
+ },
+ "upupa epops": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "ASO",
+   "AFS",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "corvus corax": {
+  "regiones": [
+   "AME",
+   "EU",
+   "ASO",
+   "ASI",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "asio otus": {
+  "regiones": [
+   "EU",
+   "AME",
+   "ASO",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "columba livia": {
+  "regiones": [
+   "AME",
+   "ASI",
+   "EU",
+   "OCE",
+   "AFS",
+   "ASO",
+   "NAF",
+   "MDR",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "streptopelia decaocto": {
+  "regiones": [
+   "AME",
+   "EU",
+   "ASI",
+   "ASO",
+   "NAF",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "alectoris barbara": {
+  "regiones": [
+   "EU",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "puffinus puffinus": {
+  "regiones": [
+   "EU",
+   "AME"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "curruca conspicillata": {
+  "regiones": [
+   "EU",
+   "ASO",
+   "NAF",
+   "CVI",
+   "MDR"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "passer hispaniolensis": {
+  "regiones": [
+   "EU",
+   "ASO",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "ischnura senegalensis": {
+  "regiones": [
+   "AFS",
+   "ASI",
+   "ASO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "crocothemis erythraea": {
+  "regiones": [
+   "EU",
+   "AFS",
+   "ASO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "pontia daplidice": {
+  "regiones": [
+   "EU",
+   "ASO",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "sphingonotus rubescens": {
+  "regiones": [
+   "EU",
+   "NAF",
+   "ASO",
+   "MDR"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "sympetrum fonscolombii": {
+  "regiones": [
+   "EU",
+   "AFS",
+   "ASO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "anax ephippiger": {
+  "regiones": [
+   "EU",
+   "AFS",
+   "ASO",
+   "ASI",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "anax parthenope": {
+  "regiones": [
+   "EU",
+   "ASI",
+   "ASO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "ischiodon aegyptius": {
+  "regiones": [
+   "AFS",
+   "EU",
+   "NAF",
+   "ASO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "orthetrum chrysostigma": {
+  "regiones": [
+   "EU",
+   "AFS",
+   "ASO",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "philanthus triangulum": {
+  "regiones": [
+   "EU",
+   "AFS"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "chelonia mydas": {
+  "regiones": [
+   "OCE",
+   "AME",
+   "AFS",
+   "ASO",
+   "ASI",
+   "NAF"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "octopus vulgaris": {
+  "regiones": [
+   "EU",
+   "AME",
+   "AFS"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ },
+ "sparisoma cretense": {
+  "regiones": [
+   "EU",
+   "ASO",
+   "AFS",
+   "CVI",
+   "MDR",
+   "AZO"
+  ],
+  "fuente": "GBIF: países con registros (≥1 % de los registros fuera de Canarias, mínimo 30, o más de 5000), consultado el 29-11-2026"
+ }
+}

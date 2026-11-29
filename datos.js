@@ -30,37 +30,7 @@ window.ESTATUS = {
   "entorno":            { es: "Entorno de la reserva",    en: "Around the reserve",       de: "Umgebung des Reservats" }
 };
 
-/* Islas donde vive cada endemismo canario. Animales: presencia segura según el
-   Banco de Datos de Biodiversidad de Canarias. Fuente: listados de
-   endemicascanarias.com por islas (23 nov 2026). H Hierro, P La Palma,
-   G La Gomera, T Tenerife, C Gran Canaria, F Fuerteventura, L Lanzarote. */
-window.ISLAS = {
-  "argyranthemum gracile": "T",
-  "lavandula canariensis": "T",
-  "monanthes pallens": "GT",
-  "ceropegia fusca": "TC",
-  "lotus sessilifolius": "GTC",
-  "marcetella moquiniana": "GTC",
-  "sonchus capillaris": "GTC",
-  "reseda scoparia": "PGTC",
-  "allagopappus canariensis": "HGTC",
-  "cneorum pulverulentum": "HGTC",
-  "euphorbia lamarckii": "HPGT",
-  "bosea yervamora": "HPGTCF",
-  "euphorbia canariensis": "HPGTCF",
-  "plocama pendula": "HPGTCF",
-  "campylanthus salsoloides": "PGTCFL",
-  "autonoe haemorrhoidalis": "HPGTCFL",
-  "forsskaolea angustifolia": "HPGTCFL",
-  "kleinia neriifolia": "HPGTCFL",
-  "gallotia galloti": "T",
-  "pimelia canariensis": "T",
-  "leptochilus cruentatus": "GTC",
-  "colletes moricei": "PGTC",
-  "camponotus feae": "HGTCFL",
-  "tarentola delalandii": "PT",
-  "argyranthemum frutescens": "GTC"  /* Banco de Datos: presencia segura en G, T y C; en el resto, traslocada */
-};
+/* Las islas de cada especie están en distribucion.js (herramientas/generar_distribucion.py). */
 
 /* Estado de conservación (solo lo que no es «preocupación menor»), revisado el
    23 nov 2026. «uicn»: Lista Roja mundial de la UICN (vía iNaturalist).
