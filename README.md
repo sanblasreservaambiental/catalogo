@@ -92,3 +92,7 @@ El nivel se puede fijar en el enlace con `?nivel=1` … `?nivel=4`.
 ## Enlaces directos
 
 Cada ficha tiene su propia dirección, p. ej. `…/catalogo/#cardon`, y el idioma se puede fijar con `?lang=en` o `?lang=de`.
+
+## Estadísticas de visitas
+
+`index.html` carga `../analitica.js`, que vive en el repositorio `materiales` (aviso de cookies y Google Analytics solo con consentimiento). Publicado en `materiales/catalogo/` funciona; servido suelto desde este repositorio no encuentra el archivo y la web sigue igual, sin analítica. Sin conexión tampoco pasa nada: el service worker no guarda ni toca las peticiones a Google.
