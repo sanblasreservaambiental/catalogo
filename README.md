@@ -63,6 +63,8 @@ Cada ficha muestra dos filas:
   tiene presencia segura según el Banco de Datos de Biodiversidad de Canarias
   (`herramientas/bdbc-especies.csv`, código «s»). No cuentan las dudosas,
   traslocadas ni extinguidas. Si la ficha es de una subespecie, se usa su fila.
+  Excepciones puestas a mano por el equipo: `ISLAS_MANUAL` en
+  `herramientas/generar_distribucion.py` (p. ej. Tenerife en la tunera india).
 - **Fuera** (u **Origen** en las introducidas): dónde más vive, por regiones.
   Las endémicas de Canarias dicen «Solo vive en Canarias» (o «en Tenerife»).
   El resto sale de `herramientas/distribucion-mundo.json`: plantas, distribución

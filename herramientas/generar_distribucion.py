@@ -27,6 +27,13 @@ ALIAS = {
     "lanius meridionalis koenigi": "lanius excubitor koenigi",
 }
 
+# Islas añadidas a mano por el equipo, además de las del BDBC
+# (30-11-2026: la tunera india está en la reserva, aunque el BDBC solo la dé
+# segura en Gran Canaria; decidido por la persona, igual que en la guía impresa)
+ISLAS_MANUAL = {
+    "opuntia stricta": "T",
+}
+
 
 def clave(nombre, palabras=2):
     return " ".join(nombre.lower().split()[:palabras])
@@ -84,7 +91,8 @@ def main():
         if not fila:
             sin_datos.append(n)
             continue
-        i = islas_seguras(fila[5])
+        i = islas_seguras(fila[5]) + ISLAS_MANUAL.get(clave(n), "")
+        i = "".join(x for x in ORDEN if x in i)
         if i:
             islas[clave(n)] = i
     try:

@@ -60,7 +60,7 @@ window.ISLAS = {
  "motacilla cinerea": "PGTC",
  "numenius phaeopus": "HPGTCFL",
  "octopus vulgaris": "HPGTCFL",
- "opuntia stricta": "C",
+ "opuntia stricta": "TC",
  "orthetrum chrysostigma": "HPGTCF",
  "oryctolagus cuniculus": "HPGTCFL",
  "passer hispaniolensis": "HPGTCFL",
