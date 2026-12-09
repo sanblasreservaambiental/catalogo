@@ -1,7 +1,7 @@
 /* Generado por herramientas/actualizar_inat.py — no editar a mano.
  * Observaciones de iNaturalist en un radio de 0.75 km alrededor de San Blas Reserva Ambiental. */
 window.INAT = {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "zona": {
   "lat": 28.0385,
   "lng": -16.6035,
@@ -44,9 +44,10 @@ window.INAT = {
    "foto": {
     "src": "img/inat/35995.jpeg",
     "tipo": "foto",
-    "credito": "(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)",
-    "licencia": "cc-by",
-    "url": "https://www.inaturalist.org/photos/84926950"
+    "credito": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
+    "licencia": "cc-by-nc",
+    "url": "https://www.inaturalist.org/photos/315334223",
+    "entera": true
    }
   },
   {
@@ -863,9 +864,9 @@ window.INAT = {
    "foto": {
     "src": "img/inat/1289469.jpg",
     "tipo": "foto",
-    "credito": "(c) Paul Cools, some rights reserved (CC BY-NC)",
+    "credito": "(c) Tânia Araújo, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/3177612"
+    "url": "https://www.inaturalist.org/photos/14066697"
    }
   },
   {
@@ -1332,11 +1333,11 @@ window.INAT = {
     "nativa"
    ],
    "foto": {
-    "src": "img/inat/13854.jpg",
+    "src": "img/inat/13854.jpeg",
     "tipo": "foto",
-    "credito": "(c) Agustín Povedano, some rights reserved (CC BY-NC-SA)",
-    "licencia": "cc-by-nc-sa",
-    "url": "https://www.inaturalist.org/photos/620387040"
+    "credito": "(c) Christoph Moning, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "url": "https://www.inaturalist.org/photos/98727834"
    }
   },
   {
@@ -1547,7 +1548,7 @@ window.INAT = {
    "taxon_id": 1364040,
    "cientifico": "Camponotus feae",
    "nombre": {
-    "es": "Hormiga carpintera"
+    "es": "Hormigón de tabaibas"
    },
    "grupo": "insectos",
    "observaciones": 0,
@@ -1565,6 +1566,33 @@ window.INAT = {
     "credito": "(c) Mónica Pérez-Gil, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
     "url": "https://www.inaturalist.org/photos/286315998"
+   }
+  },
+  {
+   "taxon_id": 43151,
+   "cientifico": "Oryctolagus cuniculus",
+   "nombre": {
+    "es": "Conejo europeo",
+    "en": "European Rabbit",
+    "de": "Wildkaninchen"
+   },
+   "grupo": "mamiferos",
+   "observaciones": 0,
+   "investigacion": 0,
+   "observadores": 0,
+   "ultima": "",
+   "proyecto": 0,
+   "estatus": [
+    "introducida",
+    "invasora",
+    "vista-reserva"
+   ],
+   "foto": {
+    "src": "img/inat/43151.jpg",
+    "tipo": "foto",
+    "credito": "(c) Alexis Lours, some rights reserved (CC BY)",
+    "licencia": "cc-by",
+    "url": "https://www.inaturalist.org/photos/137362674"
    }
   },
   {
@@ -1586,11 +1614,11 @@ window.INAT = {
     "vista-reserva"
    ],
    "foto": {
-    "src": "img/inat/73966.jpg",
+    "src": "img/inat/73966.jpeg",
     "tipo": "foto",
-    "credito": "(c) Pablo Pozo, some rights reserved (CC BY-NC)",
+    "credito": "(c) henne_, some rights reserved (CC BY-NC)",
     "licencia": "cc-by-nc",
-    "url": "https://www.inaturalist.org/photos/537950094"
+    "url": "https://www.inaturalist.org/photos/345861654"
    }
   }
  ]

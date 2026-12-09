@@ -45,7 +45,7 @@
     "Fagonia cretica": "Abrojo",
     "Gallotia galloti": "Lagarto tizón",
     "Chelonia mydas": "Tortuga verde",
-    "Camponotus feae": "Hormiga carpintera",
+    "Camponotus feae": "Hormigón de tabaibas",
     "Trachinus draco": "Pez araña",
     "Pimelia canariensis": "Pimelia tinerfeña costera",
     "Allagopappus canariensis": "Madama de risco",
@@ -56,7 +56,8 @@
     "Patellifolia procumbens": "Marmojaya",
     "Polycarpaea nivea": "Saladillo blanco",
     "Passer hispaniolensis": "Gorrión moruno",
-    "Tarentola delalandii": "Perenquén canario"
+    "Tarentola delalandii": "Perenquén canario",
+    "Oryctolagus cuniculus": "Conejo europeo"
   },
   "estatus": {
     "Gallotia galloti": [
@@ -227,6 +228,10 @@
     ],
     "Tarentola delalandii": [
       "endemica-canaria"
+    ],
+    "Oryctolagus cuniculus": [
+      "introducida",
+      "invasora"
     ]
   },
   "nombres_rangos": {
@@ -358,8 +363,43 @@
   "anadir": {
     "_nota": "Especies vistas en San Blas por el equipo de la reserva aunque no tengan observaciones en iNaturalist dentro de la zona (taxon_id de iNaturalist).",
     "1364040": "Camponotus feae",
-    "73966": "Tarentola delalandii"
+    "73966": "Tarentola delalandii",
+    "43151": "Oryctolagus cuniculus"
   },
   "_fuente_estatus": "Endemicidad, origen y nombres comunes revisados el 23 nov 2026 con el Banco de Datos de Biodiversidad de Canarias (biodiversidadcanarias.es); copia de su exportación en herramientas/bdbc-especies.csv (UTF-8, separada por «;»).",
-  "_fuente_tenerife": "Endemismos exclusivos de Tenerife: listado de plantas vasculares de endemicascanarias.com que pasó el usuario el 23 nov 2026."
+  "_fuente_tenerife": "Endemismos exclusivos de Tenerife: listado de plantas vasculares de endemicascanarias.com que pasó el usuario el 23 nov 2026.",
+  "fotos": {
+    "_nota": "Foto fija por taxon_id, la misma que en las guías impresas (materiales/guias/herramientas/fotos.tsv). Si se cambia, borrar img/inat/<taxon_id>.* para que se baje la nueva. «entera»: la miniatura muestra la foto completa sobre fondo desenfocado (como en la guía).",
+    "73966": {
+      "foto_id": "345861654",
+      "ext": "jpeg",
+      "licencia": "cc-by-nc",
+      "credito": "(c) henne_, some rights reserved (CC BY-NC)"
+    },
+    "43151": {
+      "foto_id": "137362674",
+      "ext": "jpg",
+      "licencia": "cc-by",
+      "credito": "(c) Alexis Lours, some rights reserved (CC BY)"
+    },
+    "1289469": {
+      "foto_id": "14066697",
+      "ext": "jpg",
+      "licencia": "cc-by-nc",
+      "credito": "(c) Tânia Araújo, some rights reserved (CC BY-NC)"
+    },
+    "13854": {
+      "foto_id": "98727834",
+      "ext": "jpeg",
+      "licencia": "cc-by",
+      "credito": "(c) Christoph Moning, some rights reserved (CC BY)"
+    },
+    "35995": {
+      "foto_id": "315334223",
+      "ext": "jpeg",
+      "licencia": "cc-by-nc",
+      "credito": "(c) Maksymilian Wojtkiewicz, some rights reserved (CC BY-NC)",
+      "entera": true
+    }
+  }
 }

@@ -259,6 +259,10 @@ def generar(aj):
         if f["taxon_id"] in aj.get("anadir", {}):
             estatus.append("vista-reserva")
         foto = None
+        # Fotos elegidas a mano (las mismas que en las guías impresas)
+        fija = aj.get("fotos", {}).get(f["taxon_id"])
+        if fija:
+            f = {**f, **fija}
         nombre_final = aj.get("alias", {}).get(cient, cient)
         if f["licencia"] in LICENCIAS and f["foto_id"] and " ".join(nombre_final.lower().split()[:2]) not in propias:
             ext = f["ext"] or "jpg"
@@ -274,6 +278,8 @@ def generar(aj):
             if ruta:
                 foto = {"src": ruta, "tipo": "foto", "credito": f["credito"], "licencia": f["licencia"],
                         "url": f"https://www.inaturalist.org/photos/{f['foto_id']}"}
+                if fija and fija.get("entera"):
+                    foto["entera"] = True
         salida.append({"taxon_id": int(f["taxon_id"]), "cientifico": nombre_final,
                        "nombre": nombre, "grupo": GRUPO.get(f["grupo_inat"], "otros"),
                        "observaciones": int(f["observaciones"]), "investigacion": int(f["investigacion"]),
@@ -301,6 +307,8 @@ def main():
         consultar_taxonomia(aj)
     generar(aj)
     generar_taxonomia(aj)
+    import generar_distribucion
+    generar_distribucion.main()
     import generar_offline
     generar_offline.main()
 

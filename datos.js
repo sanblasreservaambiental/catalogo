@@ -30,37 +30,7 @@ window.ESTATUS = {
   "entorno":            { es: "Entorno de la reserva",    en: "Around the reserve",       de: "Umgebung des Reservats" }
 };
 
-/* Islas donde vive cada endemismo canario. Animales: presencia segura según el
-   Banco de Datos de Biodiversidad de Canarias. Fuente: listados de
-   endemicascanarias.com por islas (23 nov 2026). H Hierro, P La Palma,
-   G La Gomera, T Tenerife, C Gran Canaria, F Fuerteventura, L Lanzarote. */
-window.ISLAS = {
-  "argyranthemum gracile": "T",
-  "lavandula canariensis": "T",
-  "monanthes pallens": "GT",
-  "ceropegia fusca": "TC",
-  "lotus sessilifolius": "GTC",
-  "marcetella moquiniana": "GTC",
-  "sonchus capillaris": "GTC",
-  "reseda scoparia": "PGTC",
-  "allagopappus canariensis": "HGTC",
-  "cneorum pulverulentum": "HGTC",
-  "euphorbia lamarckii": "HPGT",
-  "bosea yervamora": "HPGTCF",
-  "euphorbia canariensis": "HPGTCF",
-  "plocama pendula": "HPGTCF",
-  "campylanthus salsoloides": "PGTCFL",
-  "autonoe haemorrhoidalis": "HPGTCFL",
-  "forsskaolea angustifolia": "HPGTCFL",
-  "kleinia neriifolia": "HPGTCFL",
-  "gallotia galloti": "T",
-  "pimelia canariensis": "T",
-  "leptochilus cruentatus": "GTC",
-  "colletes moricei": "PGTC",
-  "camponotus feae": "HGTCFL",
-  "tarentola delalandii": "PT",
-  "argyranthemum frutescens": "GTC"  /* Banco de Datos: presencia segura en G, T y C; en el resto, traslocada */
-};
+/* Las islas de cada especie están en distribucion.js (herramientas/generar_distribucion.py). */
 
 /* Estado de conservación (solo lo que no es «preocupación menor»), revisado el
    23 nov 2026. «uicn»: Lista Roja mundial de la UICN (vía iNaturalist).
@@ -318,7 +288,7 @@ window.ESPECIES = [
   id: "tarro-canelo", grupo: "aves", cientifico: "Tadorna ferruginea",
   nombre: { es: "Tarro canelo", en: "Ruddy shelduck", de: "Rostgans" },
   estatus: ["nativa"],
-  foto: { src: "img/tarro-canelo.jpg", tipo: "foto", credito: "(c) Przemek Chmielewski, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/655252785" },
+  foto: { src: "img/tarro-canelo.jpg", tipo: "foto", credito: "(c) egorbirder, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/118676181", entera: true },
   descripcion: {
     es: "Pato grande de color canela anaranjado, con la cabeza más clara y las alas blancas y negras que se ven al volar. Llegó por sí solo a Fuerteventura a finales del siglo XX y desde allí se ha ido viendo en otras islas, en charcas y embalses.",
     en: "A large orange-cinnamon duck with a paler head and black-and-white wings visible in flight. It colonised Fuerteventura on its own at the end of the 20th century and has since been seen on other islands, at ponds and reservoirs.",
@@ -382,7 +352,7 @@ window.ESPECIES = [
   id: "alcaudon-real", grupo: "aves", cientifico: "Lanius meridionalis koenigi",
   nombre: { es: "Alcaudón real", en: "Southern grey shrike", de: "Südlicher Raubwürger" },
   estatus: ["subespecie-endemica", "residente"],
-  foto: { src: "img/alcaudon-real.jpg", tipo: "foto", credito: "(c) František Lamla, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/483148036" },
+  foto: { src: "img/alcaudon-real.jpg", tipo: "foto", credito: "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)", licencia: "cc-by-nc-sa", url: "https://www.inaturalist.org/photos/63102844" },
   descripcion: {
     es: "Pájaro gris y blanco con un antifaz negro y pico ganchudo, como un pequeño halcón. Se posa en lo alto de los arbustos para vigilar y caza insectos, lagartijas y hasta pequeños pájaros. En Canarias orientales y Tenerife vive una subespecie propia.",
     en: "A grey-and-white bird with a black mask and hooked bill, like a small falcon. It perches on top of shrubs to keep watch and hunts insects, lizards and even small birds. An endemic subspecies lives in the eastern Canaries and Tenerife.",
@@ -398,7 +368,7 @@ window.ESPECIES = [
   id: "garza-real", grupo: "aves", cientifico: "Ardea cinerea",
   nombre: { es: "Garza real", en: "Grey heron", de: "Graureiher" },
   estatus: ["invernante"],
-  foto: { src: "img/garza-real.jpg", tipo: "foto", credito: "no rights reserved (CC0)", licencia: "cc0", url: "https://www.inaturalist.org/photos/521232038" },
+  foto: { src: "img/garza-real.jpg", tipo: "foto", credito: "no rights reserved (CC0)", licencia: "cc0", url: "https://www.inaturalist.org/photos/521232038", entera: true },
   descripcion: {
     es: "Garza grande y gris, de cuello largo y pico amarillo en forma de puñal, con una ceja negra que termina en un penacho. Se queda inmóvil mucho rato en la orilla del mar o de las charcas esperando a que pase un pez. Vuela con el cuello recogido en forma de S.",
     en: "A large grey heron with a long neck, a dagger-like yellow bill and a black eyebrow ending in a plume. It stands motionless for a long time on the seashore or by ponds, waiting for a fish to pass. It flies with its neck folded in an S shape.",
@@ -462,7 +432,7 @@ window.ESPECIES = [
   id: "gallineta-comun", grupo: "aves", cientifico: "Gallinula chloropus",
   nombre: { es: "Gallineta común", en: "Common moorhen", de: "Teichhuhn" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/gallineta-comun.jpg", tipo: "foto", credito: "(c) Mapi, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/244345399" },
+  foto: { src: "img/gallineta-comun.jpg", tipo: "foto", credito: "(c) Alexis Lours, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/171773229" },
   descripcion: {
     es: "Ave acuática oscura con el pico rojo y la punta amarilla, una línea blanca en el costado y patas verdes con dedos muy largos. Nada moviendo la cabeza adelante y atrás y se esconde enseguida entre las plantas de charcas y estanques.",
     en: "A dark waterbird with a red, yellow-tipped bill, a white line along its flank and green legs with very long toes. It swims bobbing its head back and forth and quickly hides among the plants of ponds and pools.",
@@ -478,7 +448,7 @@ window.ESPECIES = [
   id: "vencejo-unicolor", grupo: "aves", cientifico: "Apus unicolor",
   nombre: { es: "Vencejo unicolor", en: "Plain swift", de: "Einfarbsegler" },
   estatus: ["endemica-macaro", "estival"],
-  foto: { src: "img/vencejo-unicolor.jpg", tipo: "foto", credito: "(c) David Barros Cardona, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/179028872" },
+  foto: { src: "img/vencejo-unicolor.jpg", tipo: "foto", credito: "(c) Jan Ebr & Ivana Ebrová, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/121317645" },
   descripcion: {
     es: "Ave pardo oscura con alas largas en forma de hoz, siempre en el aire: come, bebe y hasta duerme volando, y casi nunca se posa en el suelo. Solo cría en Canarias y Madeira. En invierno muchos se van a África.",
     en: "A dark brown bird with long, sickle-shaped wings, always in the air: it eats, drinks and even sleeps while flying, and almost never lands on the ground. It breeds only in the Canaries and Madeira. Many migrate to Africa in winter.",
@@ -494,7 +464,7 @@ window.ESPECIES = [
   id: "tabobo", grupo: "aves", cientifico: "Upupa epops",
   nombre: { es: "Tabobo", en: "Hoopoe", de: "Wiedehopf" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/tabobo.jpg", tipo: "foto", credito: "(c) hedgyca, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/480219291" },
+  foto: { src: "img/tabobo.jpg", tipo: "foto", credito: "(c) Андреенков Олег Владимирович, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/213794829" },
   descripcion: {
     es: "Inconfundible: plumaje anaranjado, alas a rayas blancas y negras, pico largo y curvo y una cresta en abanico que abre cuando se asusta. Busca larvas e insectos picando en el suelo. Su canto es un «bu-bu-bu» suave.",
     en: "Unmistakable: orange plumage, black-and-white striped wings, a long curved bill and a fan-shaped crest that it raises when alarmed. It probes the ground for larvae and insects. Its call is a soft “oop-oop-oop”.",
@@ -542,7 +512,7 @@ window.ESPECIES = [
   id: "paloma-bravia", grupo: "aves", cientifico: "Columba livia",
   nombre: { es: "Paloma bravía", en: "Rock dove", de: "Felsentaube" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/paloma-bravia.jpg", tipo: "foto", credito: "(c) Christoph Moning, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/183573133" },
+  foto: { src: "img/paloma-bravia.jpg", tipo: "foto", credito: "(c) Nik Borrow, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/137179216" },
   descripcion: {
     es: "Paloma gris azulada con reflejos verdes y morados en el cuello y dos barras negras en las alas. La paloma salvaje anida en riscos y cuevas de los barrancos y de la costa.",
     en: "A bluish-grey pigeon with green and purple sheen on the neck and two black wing bars. The wild form nests on cliffs and in caves in ravines and along the coast.",
@@ -558,7 +528,7 @@ window.ESPECIES = [
   id: "tortola-turca", grupo: "aves", cientifico: "Streptopelia decaocto",
   nombre: { es: "Tórtola turca", en: "Eurasian collared dove", de: "Türkentaube" },
   estatus: ["nativa", "residente"],
-  foto: { src: "img/tortola-turca.jpg", tipo: "foto", credito: "(c) Arctic, some rights reserved (CC BY)", licencia: "cc-by", url: "https://www.inaturalist.org/photos/55836184" },
+  foto: { src: "img/tortola-turca.jpg", tipo: "foto", credito: "(c) Antti Henttonen, some rights reserved (CC BY-NC)", licencia: "cc-by-nc", url: "https://www.inaturalist.org/photos/210979483" },
   descripcion: {
     es: "Tórtola de color crema grisáceo con un collar negro fino en la nuca. Su arrullo de tres notas se oye mucho en pueblos y jardines. Se ha extendido por toda Europa en el siglo XX y llegó a Canarias en los años noventa.",
     en: "A greyish-cream dove with a thin black collar on the nape. Its three-note cooing is often heard in villages and gardens. It spread across Europe during the 20th century and reached the Canaries in the 1990s.",

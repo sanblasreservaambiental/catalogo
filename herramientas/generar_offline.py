@@ -12,7 +12,7 @@ import os
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIJOS = ["./", "index.html", "estilo.css", "datos.js", "datos-inat.js",
-         "taxonomia.js", "catalogo.js", "offline.js", "manifest.webmanifest"]
+         "taxonomia.js", "distribucion.js", "catalogo.js", "offline.js", "manifest.webmanifest"]
 CARPETAS = ["img", "iconos"]
 
 

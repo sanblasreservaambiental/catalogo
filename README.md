@@ -13,6 +13,7 @@ Pensada para publicarse en https://sanblasreservaambiental.org/catalogo/ (GitHub
 | `datos.js` | Las fichas de cada especie, en los tres idiomas. Aquí se corrigen textos o se añaden especies. |
 | `datos-inat.js` | Especies observadas en iNaturalist alrededor de la reserva (se genera con el script). |
 | `taxonomia.js` | Reino, clase, orden y familia de cada especie, para el selector de nivel (se genera con el script). |
+| `distribucion.js` | Islas y distribución fuera de Canarias de cada especie (se genera con `herramientas/generar_distribucion.py`). |
 | `img/` | Imágenes de las guías de plantas y aves de San Blas. |
 | `img/inat/` | Fotos de iNaturalist con licencia Creative Commons (las descarga el script). |
 | `herramientas/actualizar_inat.py` | Actualiza `datos-inat.js` desde el proyecto de iNaturalist. |
@@ -49,6 +50,38 @@ o CC BY-NC-SA), elegidas a mano y, siempre que se pudo, tomadas en el sur de Ten
 (ficha, número de foto, licencia y autoría) está en `herramientas/fotos-aves.tsv`. Para cambiar una,
 editar esa línea, bajar `https://inaturalist-open-data.s3.amazonaws.com/photos/<número>/medium.<ext>`
 a `img/<ficha>.jpg` y poner los mismos datos en la `foto` de esa ave en `datos.js`.
+
+Las especies que solo salen de iNaturalist (perenquén, conejo, curruca tomillera, gorrión moruno…)
+pueden llevar una foto fija en `ajustes-inat.json` → `fotos` (por `taxon_id`). Son las mismas fotos que
+las guías impresas de materiales (`guias/herramientas/fotos.tsv`), para que coincidan.
+
+## Distribución
+
+Cada ficha muestra dos filas:
+
+- **Islas:** las siete islas como círculos; en color, las islas donde la especie
+  tiene presencia segura según el Banco de Datos de Biodiversidad de Canarias
+  (`herramientas/bdbc-especies.csv`, código «s»). No cuentan las dudosas,
+  traslocadas ni extinguidas. Si la ficha es de una subespecie, se usa su fila.
+  Excepciones puestas a mano por el equipo: `ISLAS_MANUAL` en
+  `herramientas/generar_distribucion.py` (p. ej. Tenerife en la tunera india).
+- **Fuera** (u **Origen** en las introducidas): dónde más vive, por regiones.
+  Las endémicas de Canarias dicen «Solo vive en Canarias» (o «en Tenerife»).
+  El resto sale de `herramientas/distribucion-mundo.json`: plantas, distribución
+  nativa de Kew (WCVP); animales, países con registros en GBIF (al menos el 1 %
+  de los registros de fuera de Canarias y 30 registros, o más de 5000). Cada
+  entrada guarda su fuente y, si hace falta, una nota.
+
+Tras tocar el CSV o el JSON:
+
+```
+python3 herramientas/generar_distribucion.py
+python3 herramientas/generar_offline.py
+```
+
+(`actualizar_inat.py` ya los ejecuta al final.) Una especie nueva que no sea
+endémica necesita su entrada en el JSON; si no la tiene, la ficha solo enseña
+las islas.
 
 ## Usar sin conexión (móvil)
 
